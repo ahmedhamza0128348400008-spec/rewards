@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2026-12-31T18:33:28+02:00",
- "refreshed_at_cairo": "31 ديسمبر 2026، 6:33 م",
+ "refreshed_at": "2026-12-31T19:25:19+02:00",
+ "refreshed_at_cairo": "31 ديسمبر 2026، 7:25 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 148,
-  "pending": 110,
+  "submissions": 151,
+  "pending": 113,
   "approved": 2,
   "rejected": 36,
-  "views": 2869,
-  "earnings": 4.74
+  "views": 2892,
+  "earnings": 4.78
  },
  "campaigns": [
   {
@@ -20,12 +20,12 @@
    "status_label": "نشطة",
    "status_overridden": false,
    "subs": {
-    "total": 25,
-    "pending": 25,
+    "total": 28,
+    "pending": 28,
     "approved": 0,
     "rejected": 0
    },
-   "views": 762,
+   "views": 767,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 1.91,
+   "earnings": 1.92,
    "clips": [
     {
      "p": "يوتيوب",
@@ -76,6 +76,46 @@
      "u": "https://www.youtube.com/watch?v=uGSIbttxrgM"
     },
     {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "If a woman is called difficult she is usually just holding him accountable. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=XBFIwWgK0ik"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "They don't want an equal partner- they want a mother and a daughter. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=AUMZDrL9joA"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "You don't have to bring women down to make your point. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=_l-6LHGcvAw"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "As long as women chase what it looks like they stay unhappy. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=nIARBJDGV6Q"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "Choose the man that loves you- not the one that looks good. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=UOuRvyLN0Wg"
+    },
+    {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
      "t": "Earlier marriage gives you time to grow together. @AugustMoor",
@@ -94,38 +134,6 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
-     "t": "If a woman is called difficult she is usually just holding him accountable. @AugustMoor",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.youtube.com/watch?v=XBFIwWgK0ik"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "They don't want an equal partner- they want a mother and a daughter. @AugustMoor",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.youtube.com/watch?v=AUMZDrL9joA"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "You don't have to bring women down to make your point. @AugustMoor",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.youtube.com/watch?v=_l-6LHGcvAw"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "As long as women chase what it looks like they stay unhappy. @AugustMoor",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.youtube.com/watch?v=nIARBJDGV6Q"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
      "t": "Earlier marriage gives you time to grow together. @AugustMoor",
      "s": "pending",
      "v": 1,
@@ -134,18 +142,34 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
-     "t": "Choose the man that loves you- not the one that looks good. @AugustMoor",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.youtube.com/watch?v=UOuRvyLN0Wg"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
      "t": "Why do women call good men corny. @AugustMoor",
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=eoBvg8iP9Es"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Most people date the same person with a different name. @AugustMoor",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "They just wanna say they're in a relationship. @AugustMoor",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725518605680430354"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Instability is one of the biggest fears from a lot of girls and a lot of women. @AugustMoor",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725515338888088852"
     },
     {
      "p": "تيك توك",
@@ -258,7 +282,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1153,
+   "views": 1154,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -311,6 +335,14 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
+     "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
      "t": "Everyone in the room scales with paid ads. He grew on organic. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 0,
@@ -323,14 +355,6 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=hLh0zjYAyAA"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4"
     }
    ]
   },
@@ -347,7 +371,7 @@
     "approved": 2,
     "rejected": 36
    },
-   "views": 659,
+   "views": 660,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -402,7 +426,7 @@
      "a": "9889not sure",
      "t": "MISFITZ: built for mobile and free to play",
      "s": "rejected",
-     "v": 73,
+     "v": 74,
      "u": "https://www.youtube.com/watch?v=Le6-3Uz7_os"
     },
     {
@@ -684,7 +708,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 140,
+   "views": 149,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -701,14 +725,14 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.21,
+   "earnings": 0.22,
    "clips": [
     {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
      "t": "oh come on that was my run in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "pending",
-     "v": 94,
+     "v": 101,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388608194055431"
     },
     {
@@ -716,7 +740,7 @@
      "a": "@ahmedhamza3123",
      "t": "Ad: I'm paid by GROWEFX to share this clip. The real lesson is not the result. #GROWEFX",
      "s": "pending",
-     "v": 12,
+     "v": 13,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725448839926254856"
     },
     {
@@ -874,6 +898,14 @@
     {
      "p": "يوتيوب",
      "a": "MedLore",
+     "t": "For parents: point them at a target, then help them get there #GROWEFX",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.youtube.com/watch?v=NHtDqu8Gglc"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "MedLore",
      "t": "See the destination first. Then the path makes sense #GROWEFX",
      "s": "pending",
      "v": 1,
@@ -944,14 +976,6 @@
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725388448604966164"
     },
     {
-     "p": "يوتيوب",
-     "a": "MedLore",
-     "t": "For parents: point them at a target, then help them get there #GROWEFX",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.youtube.com/watch?v=NHtDqu8Gglc"
-    },
-    {
      "p": "تيك توك",
      "a": "@ahmed.hamza9884",
      "t": "Ad: I'm paid by GROWEFX to share this clip. The first thing that changes is not what you think. #GROWEFX",
@@ -1014,7 +1038,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 89,
+   "views": 96,
    "rate_label": "$0.70–$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1044,14 +1068,14 @@
    ],
    "cap_label": "حد $500 لكل مقطع",
    "cap": 500.0,
-   "earnings": 0.09,
+   "earnings": 0.1,
    "clips": [
     {
      "p": "إنستجرام",
      "a": "",
      "t": "In the mystical heart of Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
-     "v": 89,
+     "v": 96,
      "u": "https://www.instagram.com/reel/DhngP0ogXaF/"
     },
     {
@@ -1901,37 +1925,37 @@
   }
  ],
  "now": {
-  "stamp": "31 ديسمبر 2026، 6:33 م",
+  "stamp": "31 ديسمبر 2026، 7:25 م",
   "items": [
    {
-    "who": "أرقام المشاهدات",
-    "stage": "بيقرا مشاهدات كل مقطع من الحساب",
+    "who": "قناة يوتيوب التانية",
+    "stage": "بيرفع المقاطع ويقدّمها على الحملة",
     "when": "دلوقتي",
-    "at": "2026-12-31T16:33:14Z"
+    "at": "2026-12-31T17:24:21Z"
+   },
+   {
+    "who": "إيميلات الحملات",
+    "stage": "بيراقب الإيميل على أي جديد من الحملات",
+    "when": "2 دقايق",
+    "at": "2026-12-31T17:22:59Z"
+   },
+   {
+    "who": "التعليقات",
+    "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
+    "when": "3 دقايق",
+    "at": "2026-12-31T17:21:50Z"
    },
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "دلوقتي",
-    "at": "2026-12-31T16:32:55Z"
+    "when": "49 دقايق",
+    "at": "2026-12-31T16:35:35Z"
    },
    {
-    "who": "تذكير الصلاة",
-    "stage": "بيتابع تذكير الصلاة",
-    "when": "دلوقتي",
-    "at": "2026-12-31T16:31:33Z"
-   },
-   {
-    "who": "قناة يوتيوب التانية",
-    "stage": "بيرفع المقاطع ويقدّمها على الحملة",
-    "when": "2 دقايق",
-    "at": "2026-12-31T16:30:46Z"
-   },
-   {
-    "who": "AreniFi",
-    "stage": "بيقطّع المقاطع ويرفعها",
-    "when": "14 دقايق",
-    "at": "2026-12-31T16:19:19Z"
+    "who": "أرقام المشاهدات",
+    "stage": "بيقرا مشاهدات كل مقطع من الحساب",
+    "when": "50 دقايق",
+    "at": "2026-12-31T16:34:56Z"
    }
   ],
   "blocked": []

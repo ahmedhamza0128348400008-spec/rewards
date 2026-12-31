@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2026-12-31T21:45:00+02:00",
- "refreshed_at_cairo": "31 ديسمبر 2026، 9:45 م",
+ "refreshed_at": "2026-12-31T22:15:18+02:00",
+ "refreshed_at_cairo": "31 ديسمبر 2026، 10:15 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 174,
-  "pending": 136,
+  "submissions": 175,
+  "pending": 137,
   "approved": 2,
   "rejected": 36,
-  "views": 2907,
-  "earnings": 4.8
+  "views": 2915,
+  "earnings": 4.81
  },
  "campaigns": [
   {
@@ -306,7 +306,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1154,
+   "views": 1156,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -341,6 +341,14 @@
      "u": "https://www.youtube.com/watch?v=IZ63AAZ-t-Y"
     },
     {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4"
+    },
+    {
      "p": "تيك توك",
      "a": "@ahmed.hamza9884",
      "t": "The honest part of a founder trip. Factories, masterminds, flights, then the quiet bit nobody posts. Alvaro Gellings #fo",
@@ -357,12 +365,12 @@
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725170535025495297"
     },
     {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "It didn't matter what table I joined. Alvaro Gellings",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530126431046920"
     },
     {
      "p": "تيك توك",
@@ -371,14 +379,6 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530709997210881"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "It didn't matter what table I joined. Alvaro Gellings",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530126431046920"
     },
     {
      "p": "تيك توك",
@@ -475,7 +475,7 @@
     "approved": 2,
     "rejected": 36
    },
-   "views": 663,
+   "views": 666,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -491,7 +491,7 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.66,
+   "earnings": 0.67,
    "clips": [
     {
      "p": "تيك توك",
@@ -522,7 +522,7 @@
      "a": "@ahmedhamza3123",
      "t": "double slashers in a mythic keycard room #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
-     "v": 83,
+     "v": 86,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725266158563233025"
     },
     {
@@ -812,7 +812,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 151,
+   "views": 153,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -844,8 +844,16 @@
      "a": "@ahmedhamza3123",
      "t": "Ad: I'm paid by GROWEFX to share this clip. The real lesson is not the result. #GROWEFX",
      "s": "pending",
-     "v": 13,
+     "v": 14,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725448839926254856"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "GROWEFX youth transformation #ad",
+     "s": "pending",
+     "v": 6,
+     "u": "https://www.youtube.com/watch?v=6GV0yz-FnyI"
     },
     {
      "p": "إنستجرام",
@@ -854,14 +862,6 @@
      "s": "pending",
      "v": 5,
      "u": "https://www.instagram.com/reel/DhnPL03g3WY/"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "GROWEFX youth transformation #ad",
-     "s": "pending",
-     "v": 5,
-     "u": "https://www.youtube.com/watch?v=6GV0yz-FnyI"
     },
     {
      "p": "يوتيوب",
@@ -1544,7 +1544,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 8,
+   "views": 9,
    "rate_label": "$2.00/1K",
    "top_rate": 2.0,
    "rate_groups": [
@@ -1587,19 +1587,19 @@
     },
     {
      "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "This is agar on arenifi.fun. You are the small one, until you are not. Now you are the threat. Free play, no deposit. ar",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725548387667397896"
+    },
+    {
+     "p": "تيك توك",
      "a": "@ahmed.hamza9884",
      "t": "Look at the size of that snake on arenifi.fun. It ate everything. Cut it and it all drops, free lunch. No deposit needed",
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548884218400021"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "This is agar on arenifi.fun. You are the small one, until you are not. Now you are the threat. Free play, no deposit. ar",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725548387667397896"
     },
     {
      "p": "تيك توك",
@@ -1731,8 +1731,8 @@
    "status_label": "نشطة",
    "status_overridden": false,
    "subs": {
-    "total": 3,
-    "pending": 3,
+    "total": 4,
+    "pending": 4,
     "approved": 0,
     "rejected": 0
    },
@@ -1753,6 +1753,14 @@
    "cap": 750.0,
    "earnings": 0.0,
    "clips": [
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "Why they call him Airbag. Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/"
+    },
     {
      "p": "تيك توك",
      "a": "@ahmed.hamza9884",
@@ -2110,37 +2118,37 @@
   }
  ],
  "now": {
-  "stamp": "31 ديسمبر 2026، 9:45 م",
+  "stamp": "31 ديسمبر 2026، 10:15 م",
   "items": [
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "دلوقتي",
-    "at": "2026-12-31T19:44:49Z"
+    "when": "14 دقايق",
+    "at": "2026-12-31T20:00:19Z"
+   },
+   {
+    "who": "إيميلات الحملات",
+    "stage": "بيراقب الإيميل على أي جديد من الحملات",
+    "when": "17 دقايق",
+    "at": "2026-12-31T19:57:56Z"
    },
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "دلوقتي",
-    "at": "2026-12-31T19:44:48Z"
+    "when": "22 دقايق",
+    "at": "2026-12-31T19:52:22Z"
    },
    {
     "who": "طريقة القبض",
     "stage": "بيظبط حساب القبض",
-    "when": "دلوقتي",
+    "when": "30 دقايق",
     "at": "2026-12-31T19:44:38Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "دلوقتي",
+    "when": "32 دقايق",
     "at": "2026-12-31T19:43:01Z"
-   },
-   {
-    "who": "خط يوتيوب",
-    "stage": "بيرفع المقاطع على يوتيوب ويقدّمها على الحملة",
-    "when": "4 دقايق",
-    "at": "2026-12-31T19:40:20Z"
    }
   ],
   "blocked": []

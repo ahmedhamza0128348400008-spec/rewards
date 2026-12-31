@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2026-12-31T22:15:18+02:00",
- "refreshed_at_cairo": "31 ديسمبر 2026، 10:15 م",
+ "refreshed_at": "2026-12-31T22:45:41+02:00",
+ "refreshed_at_cairo": "31 ديسمبر 2026، 10:45 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 137,
   "approved": 2,
   "rejected": 36,
-  "views": 2915,
-  "earnings": 4.81
+  "views": 2977,
+  "earnings": 5.1
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 769,
+   "views": 771,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 1.92,
+   "earnings": 1.93,
    "clips": [
     {
      "p": "يوتيوب",
@@ -122,6 +122,14 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=UOuRvyLN0Wg"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "Why do women call good men corny. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725416711830244629"
     },
     {
      "p": "تيك توك",
@@ -226,14 +234,6 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417536002592001"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "Why do women call good men corny. @AugustMoor",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725416711830244629"
     },
     {
      "p": "تيك توك",
@@ -475,7 +475,7 @@
     "approved": 2,
     "rejected": 36
    },
-   "views": 666,
+   "views": 667,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -538,7 +538,7 @@
      "a": "@ahmedhamza3123",
      "t": "a mobile extraction shooter from former brawl stars devs follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
-     "v": 71,
+     "v": 72,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220467291753736"
     },
     {
@@ -800,6 +800,70 @@
    ]
   },
   {
+   "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
+   "name": "Cloud Girl Movie Clipping",
+   "org": "Eclipse",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 4,
+    "pending": 4,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 56,
+   "rate_label": "$5.00/1K",
+   "top_rate": 5.0,
+   "rate_groups": [
+    {
+     "rate": 5.0,
+     "cap": 750.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $750 لكل مقطع",
+   "cap": 750.0,
+   "earnings": 0.28,
+   "clips": [
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "Why they call him Airbag. Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 56,
+     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "How on earth can a guinea pig talk? Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Her parents were heroes. Now it's her turn. Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "A look inside the recording booth for Cloud Girl. In theaters January 8. #CloudGirl",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/"
+    }
+   ]
+  },
+  {
    "id": "4009072a-5246-4f8e-817b-01f4692fa714",
    "name": "GROWEFX Youth Clips: $1.50 per 1,000 views",
    "org": "GROWEFX",
@@ -812,7 +876,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 153,
+   "views": 156,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -865,6 +929,14 @@
     },
     {
      "p": "يوتيوب",
+     "a": "MedLore",
+     "t": "Coach Michael is a GROWEFX transformation coach #GROWEFX",
+     "s": "pending",
+     "v": 5,
+     "u": "https://www.youtube.com/watch?v=RYWSMccUFkw"
+    },
+    {
+     "p": "يوتيوب",
      "a": "Dictarico",
      "t": "Ad: I'm paid by GROWEFX to share this clip. Your why has to be bigger than the hard days. #GROWEFX",
      "s": "pending",
@@ -886,14 +958,6 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=JtCa0FHfnoc"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "MedLore",
-     "t": "Coach Michael is a GROWEFX transformation coach #GROWEFX",
-     "s": "pending",
-     "v": 2,
-     "u": "https://www.youtube.com/watch?v=RYWSMccUFkw"
     },
     {
      "p": "يوتيوب",
@@ -1724,70 +1788,6 @@
    ]
   },
   {
-   "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
-   "name": "Cloud Girl Movie Clipping",
-   "org": "Eclipse",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
-   "subs": {
-    "total": 4,
-    "pending": 4,
-    "approved": 0,
-    "rejected": 0
-   },
-   "views": 0,
-   "rate_label": "$5.00/1K",
-   "top_rate": 5.0,
-   "rate_groups": [
-    {
-     "rate": 5.0,
-     "cap": 750.0,
-     "platforms": [
-      "تيك توك",
-      "إنستجرام"
-     ]
-    }
-   ],
-   "cap_label": "حد $750 لكل مقطع",
-   "cap": 750.0,
-   "earnings": 0.0,
-   "clips": [
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "Why they call him Airbag. Cloud Girl, in theaters January 8 #CloudGirl",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "How on earth can a guinea pig talk? Cloud Girl, in theaters January 8 #CloudGirl",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Her parents were heroes. Now it's her turn. Cloud Girl, in theaters January 8 #CloudGirl",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "A look inside the recording booth for Cloud Girl. In theaters January 8. #CloudGirl",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/"
-    }
-   ]
-  },
-  {
    "id": "5bb28eb0-96bd-4944-a97e-86602bada394",
    "name": "GoKiwi: let your AI agent run your social media",
    "org": "GoKiwi",
@@ -2118,36 +2118,36 @@
   }
  ],
  "now": {
-  "stamp": "31 ديسمبر 2026، 10:15 م",
+  "stamp": "31 ديسمبر 2026، 10:45 م",
   "items": [
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "14 دقايق",
+    "when": "45 دقايق",
     "at": "2026-12-31T20:00:19Z"
    },
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "17 دقايق",
+    "when": "47 دقايق",
     "at": "2026-12-31T19:57:56Z"
    },
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "22 دقايق",
+    "when": "53 دقايق",
     "at": "2026-12-31T19:52:22Z"
    },
    {
     "who": "طريقة القبض",
     "stage": "بيظبط حساب القبض",
-    "when": "30 دقايق",
+    "when": "ساعة",
     "at": "2026-12-31T19:44:38Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "32 دقايق",
+    "when": "ساعة",
     "at": "2026-12-31T19:43:01Z"
    }
   ],

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080b10">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة المحتوى</title>
+<style>
+  :root{
+    --bg:#080b10;
+    --card:#111721;
+    --card-2:#151d29;
+    --line:#1f2a3a;
+    --text:#e9eff8;
+    --muted:#8b9bb4;
+    --money:#34d399;
+    --pending:#fbbf24;
+    --approved:#34d399;
+    --rejected:#f87171;
+    --views:#60a5fa;
+    --opp:#a78bfa;
+    --hot:#f59e0b;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Arabic",Tahoma,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    padding:0 14px 34px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+  header{padding:18px 2px 6px}
+  .top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  h1{font-size:19px;margin:0;font-weight:700;letter-spacing:.2px}
+  .acct{font-size:12px;color:var(--muted)}
+
+  .hero{
+    margin-top:14px;
+    background:linear-gradient(160deg,#0f2b22,#111a24 70%);
+    border:1px solid #1d4b3c;
+    border-radius:18px;
+    padding:16px 16px 14px;
+  }
+  .hero .label{font-size:13px;color:#9fe8cb;opacity:.95}
+  .hero .value{
+    font-size:44px;line-height:1.1;font-weight:800;color:var(--money);
+    margin-top:4px;letter-spacing:-.5px;
+  }
+  .hero .sub{font-size:12px;color:var(--muted);margin-top:6px}
+
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:12px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+  .stat .k{font-size:12px;color:var(--muted)}
+  .stat .v{font-size:25px;font-weight:750;margin-top:2px;line-height:1.15}
+  .stat.pending .v{color:var(--pending)}
+  .stat.approved .v{color:var(--approved)}
+  .stat.rejected .v{color:var(--rejected)}
+  .stat.views .v{color:var(--views)}
+  .stat.views{grid-column:1 / -1}
+
+  .listhead{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 10px}
+  .listhead h2{font-size:14px;margin:0;font-weight:700;color:#c8d4e6}
+  .listhead .sortnote{font-size:11px;color:var(--muted)}
+
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:13px 13px 12px;
+    margin-bottom:10px;
+  }
+  .card.paused{opacity:.78;background:var(--card-2)}
+  .card.opp{border-color:#3b2f63;background:linear-gradient(165deg,#191430,#111721 65%)}
+
+  .row1{display:flex;align-items:flex-start;gap:8px}
+  .name{font-size:15px;font-weight:700;line-height:1.35;flex:1;min-width:0}
+  .pill{
+    flex:0 0 auto;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;
+    border:1px solid transparent;white-space:nowrap;
+  }
+  .pill.active{color:#6ee7b7;background:rgba(52,211,153,.12);border-color:rgba(52,211,153,.35)}
+  .pill.paused{color:#cbd5e1;background:rgba(148,163,184,.14);border-color:rgba(148,163,184,.35)}
+
+  .earn{display:flex;align-items:flex-end;justify-content:space-between;margin-top:10px;gap:10px}
+  .earn .lbl{font-size:11px;color:var(--muted)}
+  .earn .amt{font-size:27px;font-weight:800;color:var(--money);line-height:1.05}
+  .earn .amt.zero{color:#5d6b80}
+
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip{font-size:12px;padding:4px 9px;border-radius:9px;background:#0e141d;border:1px solid #1b2534;color:#c3cfe0}
+  .chip b{font-weight:750}
+  .chip.p{border-color:rgba(251,191,36,.32);color:#fcd34d}
+  .chip.a{border-color:rgba(52,211,153,.32);color:#6ee7b7}
+  .chip.r{border-color:rgba(248,113,113,.30);color:#fca5a5}
+  .chip.v{border-color:rgba(96,165,250,.30);color:#93c5fd}
+
+  .facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .fact{font-size:12px;padding:4px 9px;border-radius:9px;background:#0b1119;border:1px solid #1a2433;color:#a9b8cd}
+  .fact.rate{color:#fde68a;border-color:rgba(253,230,138,.28);font-weight:700}
+  .fact.rate.hot{color:#fca5a5;border-color:rgba(248,113,113,.35)}
+  .fact.cap{color:#b6c2d6}
+
+  .opptop{display:flex;align-items:center;gap:10px;margin-top:11px}
+  .oppbig{font-size:31px;font-weight:800;color:var(--opp);line-height:1;letter-spacing:-.5px}
+  .opptxt{font-size:12.5px;color:#b9a8f0;line-height:1.4;margin-top:6px}
+  .tag{
+    font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;
+    color:#111;background:var(--opp);margin-inline-start:auto;
+  }
+
+  .plat{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .plat span{font-size:11px;color:#9fb0c8;background:#0c121a;border:1px solid #1a2433;border-radius:7px;padding:2px 7px}
+
+  footer{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.7}
+  footer .when{color:#cbd5e1;font-weight:600}
+  .banner{
+    display:none;margin-top:10px;background:#2a1215;border:1px solid #7f1d1d;color:#fca5a5;
+    border-radius:12px;padding:9px 12px;font-size:12px;
+  }
+  .banner.show{display:block}
+  .skeleton{height:118px;border-radius:16px;background:linear-gradient(90deg,#111721,#18212e,#111721);background-size:200% 100%;animation:sk 1.2s linear infinite;margin-bottom:10px}
+  @keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+  @media (min-width:560px){
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .stat.views{grid-column:auto}
+    .hero .value{font-size:52px}
+    body{max-width:640px;margin:0 auto}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <h1>لوحة المحتوى</h1>
+    <span class="acct">ahmedh-5ich</span>
+  </div>
+
+  <div class="hero">
+    <div class="label">الأرباح التقديرية لو اتقبل كل حاجة</div>
+    <div class="value num" id="totalEarn">—</div>
+    <div class="sub" id="heroSub">بنقرا الأرقام من Content Rewards…</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="k">إجمالي المشاركات</div><div class="v num" id="tSubs">—</div></div>
+    <div class="stat pending"><div class="k">قيد المراجعة</div><div class="v num" id="tPending">—</div></div>
+    <div class="stat approved"><div class="k">مقبولة</div><div class="v num" id="tApproved">—</div></div>
+    <div class="stat rejected"><div class="k">مرفوضة</div><div class="v num" id="tRejected">—</div></div>
+    <div class="stat views"><div class="k">إجمالي المشاهدات</div><div class="v num" id="tViews">—</div></div>
+  </div>
+  <div class="banner" id="banner">تعذّر تحديث الأرقام دلوقتي، اللي ظاهر آخر حاجة وصلتنا.</div>
+</header>
+
+<div class="listhead">
+  <h2>الحملات</h2>
+  <span class="sortnote" id="sortNote">مرتّبة حسب الأرباح التقديرية</span>
+</div>
+
+<main id="cards">
+  <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+</main>
+
+<footer>
+  <div>آخر تحديث للأرقام: <span class="when" id="stamp">—</span> بتوقيت القاهرة</div>
+  <div>الصفحة بتعيد تحميل الأرقام لوحدها كل 30 ثانية.</div>
+  <div style="margin-top:6px;opacity:.8">الأرقام من حسابك على Content Rewards. الأرباح تقديرية حسب مشاهدات كل مقطع وسعر الحملة لكل ألف مشاهدة، وبحد أقصى لكل مقطع.</div>
+</footer>
+
+<script>
+(function(){
+  var REFRESH_MS = 30000;
+  var last = null;
+
+  function n(x){ return Number(x||0).toLocaleString('en-US'); }
+  function money(x, d){
+    d = (d === undefined) ? 2 : d;
+    return '$' + Number(x||0).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d});
+  }
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];
+    });
+  }
+  function num(v){ return '<span class="num">' + v + '</span>'; }
+
+  function card(c){
+    var zeroSubs = c.subs.total === 0;
+    var cls = 'card' + (c.status === 'paused' ? ' paused' : '') + (zeroSubs && c.status !== 'paused' ? ' opp' : '');
+    var h = '<article class="' + cls + '">';
+
+    h += '<div class="row1"><div class="name" dir="auto">' + esc(c.name) + '</div>';
+    h += '<span class="pill ' + (c.status === 'paused' ? 'paused' : 'active') + '">' + esc(c.status_label) + '</span></div>';
+
+    if (zeroSubs && c.status !== 'paused') {
+      var big = c.rate_groups && c.rate_groups.length ? ('$' + Number(c.top_rate).toFixed(2) + '/1K') : c.rate_label;
+      h += '<div class="opptop"><div class="oppbig num">' + esc(big) + '</div><span class="tag">فرصة</span></div>';
+      h += '<div class="opptxt">لسه مفيش مشاركات في الحملة دي — السعر ده متاح ليك من غير ما تعمل حاجة لسه.</div>';
+      h += '<div class="facts"><span class="fact cap">' + esc(c.cap_label) + '</span>';
+      h += '<span class="fact">' + num(n(c.views)) + ' مشاهدة</span></div>';
+      if (c.rate_groups && c.rate_groups.length > 1) h += plat(c.rate_groups);
+      h += '</article>';
+      return h;
+    }
+
+    h += '<div class="earn"><div><div class="lbl">أرباح تقديرية</div>';
+    h += '<div class="amt num' + (c.earnings > 0 ? '' : ' zero') + '">' + money(c.earnings) + '</div></div>';
+    h += '<div style="text-align:left"><div class="lbl">مشاهدات</div><div class="amt num" style="font-size:20px;color:var(--views)">' + n(c.views) + '</div></div></div>';
+
+    h += '<div class="chips">';
+    h += '<span class="chip p">قيد المراجعة <b class="num">' + n(c.subs.pending) + '</b></span>';
+    h += '<span class="chip a">مقبولة <b class="num">' + n(c.subs.approved) + '</b></span>';
+    h += '<span class="chip r">مرفوضة <b class="num">' + n(c.subs.rejected) + '</b></span>';
+    h += '<span class="chip v">إجمالي <b class="num">' + n(c.subs.total) + '</b></span>';
+    h += '</div>';
+
+    h += '<div class="facts">';
+    h += '<span class="fact rate' + (c.top_rate >= 3 ? ' hot' : '') + '">' + esc(c.rate_label) + '</span>';
+    h += '<span class="fact cap">' + esc(c.cap_label) + '</span>';
+    h += '</div>';
+    if (c.rate_groups && c.rate_groups.length > 1) h += plat(c.rate_groups);
+    h += '</article>';
+    return h;
+  }
+
+  function plat(groups){
+    var h = '<div class="plat">';
+    for (var i=0;i<groups.length;i++){
+      var g = groups[i];
+      h += '<span>' + esc(g.platforms.join(' · ')) + ' <span class="num">' + esc('$' + Number(g.rate).toFixed(2)) + '/1K</span></span>';
+    }
+    return h + '</div>';
+  }
+
+  function render(d){
+    last = d;
+    document.getElementById('totalEarn').textContent = money(d.totals.earnings);
+    document.getElementById('tSubs').textContent = n(d.totals.submissions);
+    document.getElementById('tPending').textContent = n(d.totals.pending);
+    document.getElementById('tApproved').textContent = n(d.totals.approved);
+    document.getElementById('tRejected').textContent = n(d.totals.rejected);
+    document.getElementById('tViews').textContent = n(d.totals.views);
+    document.getElementById('heroSub').textContent = d.campaigns.length + ' حملة مشترك فيها';
+    document.getElementById('stamp').textContent = d.refreshed_at_cairo || d.refreshed_at || '—';
+
+    var html = '';
+    for (var i=0;i<d.campaigns.length;i++) html += card(d.campaigns[i]);
+    document.getElementById('cards').innerHTML = html;
+    document.getElementById('banner').classList.remove('show');
+  }
+
+  function load(){
+    fetch('data.json?t=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(render)
+      .catch(function(){ document.getElementById('banner').classList.add('show'); });
+  }
+
+  load();
+  setInterval(load, REFRESH_MS);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) load(); });
+})();
+</script>
+</body>
+</html>

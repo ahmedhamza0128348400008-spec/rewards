@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2026-12-31T17:51:54+02:00",
- "refreshed_at_cairo": "31 ديسمبر 2026، 5:51 م",
+ "refreshed_at": "2026-12-31T18:26:32+02:00",
+ "refreshed_at_cairo": "31 ديسمبر 2026، 6:26 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 135,
-  "pending": 97,
+  "submissions": 146,
+  "pending": 108,
   "approved": 2,
   "rejected": 36,
-  "views": 2771,
-  "earnings": 4.64
+  "views": 2869,
+  "earnings": 4.74
  },
  "campaigns": [
   {
@@ -20,8 +20,8 @@
    "status_label": "نشطة",
    "status_overridden": false,
    "subs": {
-    "total": 24,
-    "pending": 24,
+    "total": 25,
+    "pending": 25,
     "approved": 0,
     "rejected": 0
    },
@@ -51,8 +51,8 @@
    "status_label": "نشطة",
    "status_overridden": false,
    "subs": {
-    "total": 4,
-    "pending": 4,
+    "total": 5,
+    "pending": 5,
     "approved": 0,
     "rejected": 0
    },
@@ -87,7 +87,7 @@
     "approved": 2,
     "rejected": 36
    },
-   "views": 655,
+   "views": 659,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -103,7 +103,7 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.65
+   "earnings": 0.66
   },
   {
    "id": "4009072a-5246-4f8e-817b-01f4692fa714",
@@ -118,7 +118,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 135,
+   "views": 140,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -135,7 +135,52 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.2
+   "earnings": 0.21
+  },
+  {
+   "id": "488d8a64-6c64-446d-8038-b74001934705",
+   "name": "Mad Honey Hunters of the Himalayas – Clips",
+   "org": "NM Trade Company BV",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 14,
+    "pending": 14,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 89,
+   "rate_label": "$0.70–$1.50/1K",
+   "top_rate": 1.5,
+   "rate_groups": [
+    {
+     "rate": 1.5,
+     "cap": 500.0,
+     "platforms": [
+      "تيك توك"
+     ]
+    },
+    {
+     "rate": 1.0,
+     "cap": 500.0,
+     "platforms": [
+      "إنستجرام",
+      "يوتيوب",
+      "فيسبوك"
+     ]
+    },
+    {
+     "rate": 0.7,
+     "cap": 500.0,
+     "platforms": [
+      "إكس"
+     ]
+    }
+   ],
+   "cap_label": "حد $500 لكل مقطع",
+   "cap": 500.0,
+   "earnings": 0.09
   },
   {
    "id": "89b88009-5202-4f0c-a071-ba4881a1578d",
@@ -206,8 +251,8 @@
    "status_label": "نشطة",
    "status_overridden": false,
    "subs": {
-    "total": 7,
-    "pending": 7,
+    "total": 8,
+    "pending": 8,
     "approved": 0,
     "rejected": 0
    },
@@ -328,8 +373,8 @@
    "status_label": "نشطة",
    "status_overridden": false,
    "subs": {
-    "total": 1,
-    "pending": 1,
+    "total": 3,
+    "pending": 3,
     "approved": 0,
     "rejected": 0
    },
@@ -472,51 +517,6 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 0.0
-  },
-  {
-   "id": "488d8a64-6c64-446d-8038-b74001934705",
-   "name": "Mad Honey Hunters of the Himalayas – Clips",
-   "org": "NM Trade Company BV",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
-   "subs": {
-    "total": 8,
-    "pending": 8,
-    "approved": 0,
-    "rejected": 0
-   },
-   "views": 0,
-   "rate_label": "$0.70–$1.50/1K",
-   "top_rate": 1.5,
-   "rate_groups": [
-    {
-     "rate": 1.5,
-     "cap": 500.0,
-     "platforms": [
-      "تيك توك"
-     ]
-    },
-    {
-     "rate": 1.0,
-     "cap": 500.0,
-     "platforms": [
-      "إنستجرام",
-      "يوتيوب",
-      "فيسبوك"
-     ]
-    },
-    {
-     "rate": 0.7,
-     "cap": 500.0,
-     "platforms": [
-      "إكس"
-     ]
-    }
-   ],
-   "cap_label": "حد $500 لكل مقطع",
-   "cap": 500.0,
    "earnings": 0.0
   },
   {
@@ -683,37 +683,37 @@
   }
  ],
  "now": {
-  "stamp": "31 ديسمبر 2026، 5:51 م",
+  "stamp": "31 ديسمبر 2026، 6:26 م",
   "items": [
    {
-    "who": "كل الحملات",
-    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "2 دقايق",
-    "at": "2026-12-31T15:49:10Z"
+    "who": "رفع إنستجرام",
+    "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
+    "when": "دلوقتي",
+    "at": "2026-12-31T16:25:38Z"
    },
    {
     "who": "قناة يوتيوب التانية",
     "stage": "بيرفع المقاطع ويقدّمها على الحملة",
-    "when": "3 دقايق",
-    "at": "2026-12-31T15:48:47Z"
-   },
-   {
-    "who": "التعليقات",
-    "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "9 دقايق",
-    "at": "2026-12-31T15:42:03Z"
+    "when": "دلوقتي",
+    "at": "2026-12-31T16:25:01Z"
    },
    {
     "who": "AreniFi",
     "stage": "بيقطّع المقاطع ويرفعها",
-    "when": "13 دقايق",
-    "at": "2026-12-31T15:38:27Z"
+    "when": "7 دقايق",
+    "at": "2026-12-31T16:19:19Z"
    },
    {
-    "who": "أرقام المشاهدات",
-    "stage": "بيقرا مشاهدات كل مقطع من الحساب",
-    "when": "16 دقايق",
-    "at": "2026-12-31T15:35:02Z"
+    "who": "كل الحملات",
+    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
+    "when": "26 دقايق",
+    "at": "2026-12-31T16:00:03Z"
+   },
+   {
+    "who": "إيميلات الحملات",
+    "stage": "بيراقب الإيميل على أي جديد من الحملات",
+    "when": "36 دقايق",
+    "at": "2026-12-31T15:50:14Z"
    }
   ],
   "blocked": []

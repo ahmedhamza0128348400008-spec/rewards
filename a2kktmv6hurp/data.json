@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T00:46:58+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 12:46 ص",
+ "refreshed_at": "2027-01-01T00:49:05+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 12:49 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -18,7 +18,7 @@
    "org": "MoorHouse",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 31,
     "pending": 31,
@@ -49,7 +49,9 @@
      "t": "She's in a 20-year age gap relationship. Here's why she'll never go back.",
      "s": "pending",
      "v": 736,
-     "u": "https://www.youtube.com/watch?v=Pnv814Xd2a4"
+     "u": "https://www.youtube.com/watch?v=Pnv814Xd2a4",
+     "dur": 0,
+     "at": "2026-12-30T19:33:22.000Z"
     },
     {
      "p": "تيك توك",
@@ -57,7 +59,9 @@
      "t": "Why do women call good men corny. @AugustMoor",
      "s": "pending",
      "v": 40,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725416711830244629"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725416711830244629",
+     "dur": 0,
+     "at": "2026-12-31T10:47:06.000Z"
     },
     {
      "p": "يوتيوب",
@@ -65,7 +69,9 @@
      "t": "Studs are not out here claiming to be men. @AugustMoor",
      "s": "pending",
      "v": 7,
-     "u": "https://www.youtube.com/watch?v=95LQoNDycsg"
+     "u": "https://www.youtube.com/watch?v=95LQoNDycsg",
+     "dur": 0,
+     "at": "2026-12-31T11:51:53.000Z"
     },
     {
      "p": "تيك توك",
@@ -73,7 +79,9 @@
      "t": "If a woman is called difficult she is usually just holding him accountable. @AugustMoor",
      "s": "pending",
      "v": 6,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420204657773831"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420204657773831",
+     "dur": 0,
+     "at": "2026-12-31T10:58:58.000Z"
     },
     {
      "p": "يوتيوب",
@@ -81,7 +89,9 @@
      "t": "Why women call good men corny, and what they actually want instead",
      "s": "pending",
      "v": 4,
-     "u": "https://www.youtube.com/watch?v=uGSIbttxrgM"
+     "u": "https://www.youtube.com/watch?v=uGSIbttxrgM",
+     "dur": 0,
+     "at": "2026-12-30T19:20:01.000Z"
     },
     {
      "p": "يوتيوب",
@@ -89,7 +99,9 @@
      "t": "If a woman is called difficult she is usually just holding him accountable. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=XBFIwWgK0ik"
+     "u": "https://www.youtube.com/watch?v=XBFIwWgK0ik",
+     "dur": 0,
+     "at": "2026-12-31T12:16:43.000Z"
     },
     {
      "p": "يوتيوب",
@@ -97,7 +109,9 @@
      "t": "They don't want an equal partner- they want a mother and a daughter. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=AUMZDrL9joA"
+     "u": "https://www.youtube.com/watch?v=AUMZDrL9joA",
+     "dur": 0,
+     "at": "2026-12-31T12:14:33.000Z"
     },
     {
      "p": "يوتيوب",
@@ -105,7 +119,9 @@
      "t": "You don't have to bring women down to make your point. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=_l-6LHGcvAw"
+     "u": "https://www.youtube.com/watch?v=_l-6LHGcvAw",
+     "dur": 0,
+     "at": "2026-12-31T12:11:48.000Z"
     },
     {
      "p": "يوتيوب",
@@ -113,7 +129,9 @@
      "t": "As long as women chase what it looks like they stay unhappy. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=nIARBJDGV6Q"
+     "u": "https://www.youtube.com/watch?v=nIARBJDGV6Q",
+     "dur": 0,
+     "at": "2026-12-31T11:46:19.000Z"
     },
     {
      "p": "يوتيوب",
@@ -121,7 +139,9 @@
      "t": "Earlier marriage gives you time to grow together. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=9fTvNapXnAU"
+     "u": "https://www.youtube.com/watch?v=9fTvNapXnAU",
+     "dur": 0,
+     "at": "2026-12-31T11:41:40.000Z"
     },
     {
      "p": "يوتيوب",
@@ -129,7 +149,9 @@
      "t": "Choose the man that loves you- not the one that looks good. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=UOuRvyLN0Wg"
+     "u": "https://www.youtube.com/watch?v=UOuRvyLN0Wg",
+     "dur": 0,
+     "at": "2026-12-31T11:35:37.000Z"
     },
     {
      "p": "تيك توك",
@@ -137,7 +159,9 @@
      "t": "Earlier marriage gives you time to grow together. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725411030070791445"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725411030070791445",
+     "dur": 0,
+     "at": "2026-12-31T10:24:40.000Z"
     },
     {
      "p": "تيك توك",
@@ -145,7 +169,9 @@
      "t": "Good men aren't boring. Safety just isn't the whole story. @AugustMoor",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725185029688708358"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725185029688708358",
+     "dur": 0,
+     "at": "2026-12-30T19:46:35.000Z"
     },
     {
      "p": "تيك توك",
@@ -153,7 +179,9 @@
      "t": "Instability is one of the biggest fears from a lot of girls and a lot of women. @AugustMoor",
      "s": "pending",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725515338888088852"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725515338888088852",
+     "dur": 0,
+     "at": "2026-12-31T17:14:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -161,7 +189,9 @@
      "t": "Why do women call good men corny. @AugustMoor",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=eoBvg8iP9Es"
+     "u": "https://www.youtube.com/watch?v=eoBvg8iP9Es",
+     "dur": 0,
+     "at": "2026-12-31T11:31:19.000Z"
     },
     {
      "p": "تيك توك",
@@ -169,7 +199,9 @@
      "t": "Self regulation is what being with someone different takes. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725522514889280789"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725522514889280789",
+     "dur": 0,
+     "at": "2026-12-31T17:33:56.000Z"
     },
     {
      "p": "تيك توك",
@@ -177,7 +209,9 @@
      "t": "Look at the man on my arm look at what he bought for me. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725521494939323668"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725521494939323668",
+     "dur": 0,
+     "at": "2026-12-31T17:29:52.000Z"
     },
     {
      "p": "تيك توك",
@@ -185,7 +219,9 @@
      "t": "They wanna complain they don't want anything different. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725520503275851060"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725520503275851060",
+     "dur": 0,
+     "at": "2026-12-31T17:26:12.000Z"
     },
     {
      "p": "تيك توك",
@@ -193,7 +229,9 @@
      "t": "Most people date the same person with a different name. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
+     "dur": 0,
+     "at": "2026-12-31T17:23:26.000Z"
     },
     {
      "p": "تيك توك",
@@ -201,7 +239,9 @@
      "t": "They just wanna say they're in a relationship. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725518605680430354"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725518605680430354",
+     "dur": 0,
+     "at": "2026-12-31T17:19:03.000Z"
     },
     {
      "p": "تيك توك",
@@ -209,7 +249,9 @@
      "t": "As long as women are chasing what it looks like instead of what it is, they'll always be unhappy. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725498925951601941"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725498925951601941",
+     "dur": 0,
+     "at": "2026-12-31T16:02:51.000Z"
     },
     {
      "p": "تيك توك",
@@ -217,7 +259,9 @@
      "t": "Studs are not out here claiming to be men. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725414276831202580"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725414276831202580",
+     "dur": 0,
+     "at": "2026-12-31T11:00:25.000Z"
     },
     {
      "p": "تيك توك",
@@ -225,7 +269,9 @@
      "t": "You don't have to bring women down to make your point. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417265499294982"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417265499294982",
+     "dur": 0,
+     "at": "2026-12-31T10:59:55.000Z"
     },
     {
      "p": "تيك توك",
@@ -233,7 +279,9 @@
      "t": "They don't want an equal partner- they want a mother and a daughter. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417536002592001"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417536002592001",
+     "dur": 0,
+     "at": "2026-12-31T10:49:01.000Z"
     },
     {
      "p": "تيك توك",
@@ -241,7 +289,9 @@
      "t": "Choose the man that loves you- not the one that looks good. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725406903949397254"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725406903949397254",
+     "dur": 0,
+     "at": "2026-12-31T10:10:09.000Z"
     },
     {
      "p": "تيك توك",
@@ -249,7 +299,9 @@
      "t": "As long as women chase what it looks like they stay unhappy. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725404812921163060"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725404812921163060",
+     "dur": 0,
+     "at": "2026-12-31T10:09:50.000Z"
     },
     {
      "p": "تيك توك",
@@ -257,7 +309,9 @@
      "t": "The strong woman narrative is being traded for something easier to live with. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228425539079432"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228425539079432",
+     "dur": 0,
+     "at": "2026-12-30T22:34:20.000Z"
     },
     {
      "p": "تيك توك",
@@ -265,7 +319,9 @@
      "t": "Earlier marriage gives you time to grow together. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228765755854088"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228765755854088",
+     "dur": 0,
+     "at": "2026-12-30T22:33:50.000Z"
     },
     {
      "p": "تيك توك",
@@ -273,7 +329,9 @@
      "t": "Instability is one of the biggest fears for a lot of women. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228095896030472"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228095896030472",
+     "dur": 0,
+     "at": "2026-12-30T22:31:11.000Z"
     },
     {
      "p": "تيك توك",
@@ -281,7 +339,9 @@
      "t": "As long as women chase what it looks like instead of what it is they stay unhappy. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725227411389861127"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725227411389861127",
+     "dur": 0,
+     "at": "2026-12-30T22:29:48.000Z"
     },
     {
      "p": "تيك توك",
@@ -289,7 +349,9 @@
      "t": "She's dated older men her whole life and the reason isn't what you think. @AugustMoor",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725183472049966388"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725183472049966388",
+     "dur": 0,
+     "at": "2026-12-30T19:38:46.000Z"
     }
    ]
   },
@@ -299,7 +361,7 @@
    "org": "DayOne Performance GmbH",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 17,
     "pending": 17,
@@ -330,7 +392,9 @@
      "t": "Nobody knows what you're going through. Keep working.",
      "s": "pending",
      "v": 1128,
-     "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w"
+     "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w",
+     "dur": 0,
+     "at": "2026-12-30T18:11:45.000Z"
     },
     {
      "p": "يوتيوب",
@@ -338,7 +402,9 @@
      "t": "The honest part of a founder trip",
      "s": "pending",
      "v": 22,
-     "u": "https://www.youtube.com/watch?v=IZ63AAZ-t-Y"
+     "u": "https://www.youtube.com/watch?v=IZ63AAZ-t-Y",
+     "dur": 0,
+     "at": "2026-12-30T18:32:58.000Z"
     },
     {
      "p": "تيك توك",
@@ -346,7 +412,9 @@
      "t": "Most founders have this grind mentality, but they don't take care of themselves. Alvaro Gellings",
      "s": "pending",
      "v": 10,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725529429350403346"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725529429350403346",
+     "dur": 0,
+     "at": "2026-12-31T18:00:56.000Z"
     },
     {
      "p": "يوتيوب",
@@ -354,7 +422,9 @@
      "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4"
+     "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4",
+     "dur": 0,
+     "at": "2026-12-31T16:15:44.000Z"
     },
     {
      "p": "تيك توك",
@@ -362,7 +432,9 @@
      "t": "The honest part of a founder trip. Factories, masterminds, flights, then the quiet bit nobody posts. Alvaro Gellings #fo",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725171681802702086"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725171681802702086",
+     "dur": 0,
+     "at": "2026-12-30T18:53:01.000Z"
     },
     {
      "p": "تيك توك",
@@ -370,7 +442,9 @@
      "t": "Nobody knows what you're going through. Keep working. If it hasn't made click yet, keep working. You will win eventually",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725170535025495297"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725170535025495297",
+     "dur": 0,
+     "at": "2026-12-30T18:49:34.000Z"
     },
     {
      "p": "تيك توك",
@@ -378,7 +452,9 @@
      "t": "It didn't matter what table I joined. Alvaro Gellings",
      "s": "pending",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530126431046920"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530126431046920",
+     "dur": 0,
+     "at": "2026-12-31T18:03:30.000Z"
     },
     {
      "p": "تيك توك",
@@ -386,7 +462,9 @@
      "t": "We grow from our own cash flow. Alvaro Gellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530709997210881"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530709997210881",
+     "dur": 0,
+     "at": "2026-12-31T18:05:39.000Z"
     },
     {
      "p": "تيك توك",
@@ -394,7 +472,9 @@
      "t": "It's so good to expand your horizon. And yeah, I'm a little bit overwhelmed right now. Alvaro Gellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725527893123665170"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725527893123665170",
+     "dur": 0,
+     "at": "2026-12-31T17:54:50.000Z"
     },
     {
      "p": "تيك توك",
@@ -402,7 +482,9 @@
      "t": "12, 13 coffees a day. Now just one. Alvaro Gellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725527358396058888"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725527358396058888",
+     "dur": 0,
+     "at": "2026-12-31T17:52:49.000Z"
     },
     {
      "p": "تيك توك",
@@ -410,7 +492,9 @@
      "t": "Everyone in the room scales with paid ads. He grew on organic. Alvaro Gellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725526851367537927"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725526851367537927",
+     "dur": 0,
+     "at": "2026-12-31T17:50:50.000Z"
     },
     {
      "p": "تيك توك",
@@ -418,7 +502,9 @@
      "t": "I'm always the black sheep at these events. Alvaro Gellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725526162822221063"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725526162822221063",
+     "dur": 0,
+     "at": "2026-12-31T17:48:08.000Z"
     },
     {
      "p": "تيك توك",
@@ -426,7 +512,9 @@
      "t": "Jet-lagged, running on two hours of sleep, and still back at the factory tomorrow. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725525632783863047"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725525632783863047",
+     "dur": 0,
+     "at": "2026-12-31T17:46:03.000Z"
     },
     {
      "p": "تيك توك",
@@ -434,7 +522,9 @@
      "t": "You could be the richest person on earth. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725525124350315794"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725525124350315794",
+     "dur": 0,
+     "at": "2026-12-31T17:44:12.000Z"
     },
     {
      "p": "تيك توك",
@@ -442,7 +532,9 @@
      "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725524353902824722"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725524353902824722",
+     "dur": 0,
+     "at": "2026-12-31T17:41:05.000Z"
     },
     {
      "p": "يوتيوب",
@@ -450,7 +542,9 @@
      "t": "Everyone in the room scales with paid ads. He grew on organic. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=BIJLDZbCGO8"
+     "u": "https://www.youtube.com/watch?v=BIJLDZbCGO8",
+     "dur": 0,
+     "at": "2026-12-31T16:30:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -458,7 +552,9 @@
      "t": "You could be the richest person on earth. Alvaro Gellings @alvarogellings",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=hLh0zjYAyAA"
+     "u": "https://www.youtube.com/watch?v=hLh0zjYAyAA",
+     "dur": 0,
+     "at": "2026-12-31T16:26:22.000Z"
     }
    ]
   },
@@ -468,7 +564,7 @@
    "org": "Eclipse",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 4,
     "pending": 4,
@@ -498,7 +594,9 @@
      "t": "Why they call him Airbag. Cloud Girl, in theaters January 8 #CloudGirl",
      "s": "pending",
      "v": 139,
-     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/"
+     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/",
+     "dur": 0,
+     "at": "2026-12-31T19:49:09.000Z"
     },
     {
      "p": "إنستجرام",
@@ -506,7 +604,9 @@
      "t": "A look inside the recording booth for Cloud Girl. In theaters January 8. #CloudGirl",
      "s": "pending",
      "v": 1,
-     "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/"
+     "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/",
+     "dur": 0,
+     "at": "2026-12-31T12:42:27.000Z"
     },
     {
      "p": "تيك توك",
@@ -514,7 +614,9 @@
      "t": "How on earth can a guinea pig talk? Cloud Girl, in theaters January 8 #CloudGirl",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908",
+     "dur": 0,
+     "at": "2026-12-31T16:08:50.000Z"
     },
     {
      "p": "تيك توك",
@@ -522,7 +624,9 @@
      "t": "Her parents were heroes. Now it's her turn. Cloud Girl, in theaters January 8 #CloudGirl",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044",
+     "dur": 0,
+     "at": "2026-12-31T16:05:47.000Z"
     }
    ]
   },
@@ -530,9 +634,9 @@
    "id": "efcdffcc-d036-4553-97eb-b85f5adb5b84",
    "name": "MISFITZ Clipping | $1,000 Budget",
    "org": "Clipping Collective",
-   "status": "paused",
-   "status_label": "متوقفة",
-   "status_overridden": true,
+   "status": "active",
+   "status_label": "نشطة",
+   "status_closed": false,
    "subs": {
     "total": 43,
     "pending": 4,
@@ -563,7 +667,9 @@
      "t": "made for mobile and free to play follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 143,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220708539796754"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220708539796754",
+     "dur": 0,
+     "at": "2026-12-30T22:13:36.000Z"
     },
     {
      "p": "تيك توك",
@@ -571,7 +677,9 @@
      "t": "the editor did it again in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 123,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725265625978785025"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725265625978785025",
+     "dur": 0,
+     "at": "2026-12-31T01:00:48.000Z"
     },
     {
      "p": "تيك توك",
@@ -579,7 +687,9 @@
      "t": "the game remembers who you teamed up with 👀 follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 122,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220202513698054"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220202513698054",
+     "dur": 0,
+     "at": "2026-12-30T22:12:51.000Z"
     },
     {
      "p": "تيك توك",
@@ -587,7 +697,9 @@
      "t": "double slashers in a mythic keycard room #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 94,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725266158563233025"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725266158563233025",
+     "dur": 0,
+     "at": "2026-12-31T01:02:04.000Z"
     },
     {
      "p": "يوتيوب",
@@ -595,7 +707,9 @@
      "t": "MISFITZ: built for mobile and free to play",
      "s": "rejected",
      "v": 74,
-     "u": "https://www.youtube.com/watch?v=Le6-3Uz7_os"
+     "u": "https://www.youtube.com/watch?v=Le6-3Uz7_os",
+     "dur": 0,
+     "at": "2026-12-30T19:57:11.000Z"
     },
     {
      "p": "تيك توك",
@@ -603,7 +717,9 @@
      "t": "a mobile extraction shooter from former brawl stars devs follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 72,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220467291753736"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220467291753736",
+     "dur": 0,
+     "at": "2026-12-30T22:13:14.000Z"
     },
     {
      "p": "تيك توك",
@@ -611,7 +727,9 @@
      "t": "a mobile extraction shooter from former brawl stars devs follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 14,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725402146216185095"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725402146216185095",
+     "dur": 0,
+     "at": "2026-12-31T09:49:01.000Z"
     },
     {
      "p": "تيك توك",
@@ -619,7 +737,9 @@
      "t": "mines are broken if you stack them where nobody looks #ad #MISFITZ @antihero_studios follow @TheRyanTheCat",
      "s": "pending",
      "v": 8,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585627902790933"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585627902790933",
+     "dur": 0,
+     "at": "2026-12-31T22:03:44.000Z"
     },
     {
      "p": "تيك توك",
@@ -627,7 +747,9 @@
      "t": "that exit was way too close 😮💨 free to play on mobile follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 8,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399526764268818"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399526764268818",
+     "dur": 0,
+     "at": "2026-12-31T09:40:24.000Z"
     },
     {
      "p": "تيك توك",
@@ -635,7 +757,9 @@
      "t": "trust no one 💀 you can ditch your duo whenever you want follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 8,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399051771874580"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399051771874580",
+     "dur": 0,
+     "at": "2026-12-31T09:39:59.000Z"
     },
     {
      "p": "تيك توك",
@@ -643,7 +767,9 @@
      "t": "12 people in Barcelona built this in under two years. Free on iOS and Android. #ad #MISFITZ @antihero_studios",
      "s": "approved",
      "v": 6,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725584976363769108"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725584976363769108",
+     "dur": 0,
+     "at": "2026-12-31T21:37:03.000Z"
     },
     {
      "p": "يوتيوب",
@@ -651,7 +777,9 @@
      "t": "MISFITZ is free to play on iOS and Android",
      "s": "rejected",
      "v": 4,
-     "u": "https://www.youtube.com/watch?v=itOKer-9DpI"
+     "u": "https://www.youtube.com/watch?v=itOKer-9DpI",
+     "dur": 0,
+     "at": "2026-12-30T19:59:19.000Z"
     },
     {
      "p": "يوتيوب",
@@ -659,7 +787,9 @@
      "t": "MISFITZ is out now on iOS and Android",
      "s": "approved",
      "v": 3,
-     "u": "https://www.youtube.com/watch?v=dZrMz7YyUAc"
+     "u": "https://www.youtube.com/watch?v=dZrMz7YyUAc",
+     "dur": 0,
+     "at": "2026-12-30T20:03:23.000Z"
     },
     {
      "p": "يوتيوب",
@@ -667,7 +797,9 @@
      "t": "You can betray your own teammate in MISFITZ",
      "s": "rejected",
      "v": 3,
-     "u": "https://www.youtube.com/watch?v=sNd-WE4Jm9U"
+     "u": "https://www.youtube.com/watch?v=sNd-WE4Jm9U",
+     "dur": 0,
+     "at": "2026-12-30T19:19:13.000Z"
     },
     {
      "p": "يوتيوب",
@@ -675,7 +807,9 @@
      "t": "MISFITZ: you can team up",
      "s": "rejected",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=vHMv9-rkb5k"
+     "u": "https://www.youtube.com/watch?v=vHMv9-rkb5k",
+     "dur": 0,
+     "at": "2026-12-30T20:08:53.000Z"
     },
     {
      "p": "تيك توك",
@@ -683,7 +817,9 @@
      "t": "12 people from barcelona built this in under two years and it is free on mobile. follow @antihero_studios #ad #MISFITZ #",
      "s": "rejected",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725179398650957057"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725179398650957057",
+     "dur": 0,
+     "at": "2026-12-30T19:23:34.000Z"
     },
     {
      "p": "تيك توك",
@@ -691,7 +827,9 @@
      "t": "he said he'd be friendly #ad #MISFITZ @antihero_studios follow @CinderRaider",
      "s": "pending",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037",
+     "dur": 0,
+     "at": "2026-12-31T22:05:04.000Z"
     },
     {
      "p": "تيك توك",
@@ -699,7 +837,9 @@
      "t": "glitch storm, a convoy and the circle closing all at once #ad #MISFITZ @antihero_studios follow @CinderRaider",
      "s": "pending",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725586191503920390"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725586191503920390",
+     "dur": 0,
+     "at": "2026-12-31T22:03:44.000Z"
     },
     {
      "p": "يوتيوب",
@@ -707,7 +847,9 @@
      "t": "Mines are secretly broken in MISFITZ #ad #MISFITZ",
      "s": "rejected",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=QkVHQjqHTBc"
+     "u": "https://www.youtube.com/watch?v=QkVHQjqHTBc",
+     "dur": 0,
+     "at": "2026-12-31T11:08:39.000Z"
     },
     {
      "p": "تيك توك",
@@ -715,7 +857,9 @@
      "t": "made for mobile and free to play follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401997314198792"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401997314198792",
+     "dur": 0,
+     "at": "2026-12-31T09:48:40.000Z"
     },
     {
      "p": "تيك توك",
@@ -723,7 +867,9 @@
      "t": "wait for the extract in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725263668614614324"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725263668614614324",
+     "dur": 0,
+     "at": "2026-12-31T00:50:27.000Z"
     },
     {
      "p": "يوتيوب",
@@ -731,7 +877,9 @@
      "t": "MISFITZ: meet the unhinged popstar",
      "s": "rejected",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=gOi9iSYJGBc"
+     "u": "https://www.youtube.com/watch?v=gOi9iSYJGBc",
+     "dur": 0,
+     "at": "2026-12-30T20:25:34.000Z"
     },
     {
      "p": "يوتيوب",
@@ -739,7 +887,9 @@
      "t": "MISFITZ: hook a wall, then pull them in",
      "s": "rejected",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=A6BsOoIQiBw"
+     "u": "https://www.youtube.com/watch?v=A6BsOoIQiBw",
+     "dur": 0,
+     "at": "2026-12-30T20:05:32.000Z"
     },
     {
      "p": "يوتيوب",
@@ -747,7 +897,9 @@
      "t": "12 people in Barcelona built this in under two years. #ad #MISFITZ",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=BRTzfFsNkEY"
+     "u": "https://www.youtube.com/watch?v=BRTzfFsNkEY",
+     "dur": 0,
+     "at": "2026-12-31T22:38:32.000Z"
     },
     {
      "p": "تيك توك",
@@ -755,7 +907,9 @@
      "t": "the game remembers who you teamed up with 👀 follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725402310549032200"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725402310549032200",
+     "dur": 0,
+     "at": "2026-12-31T09:49:24.000Z"
     },
     {
      "p": "تيك توك",
@@ -763,7 +917,9 @@
      "t": "one map and a whole other floor above you follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401836940823816"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401836940823816",
+     "dur": 0,
+     "at": "2026-12-31T09:48:14.000Z"
     },
     {
      "p": "تيك توك",
@@ -771,7 +927,9 @@
      "t": "would you ditch your duo right before extraction follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401698952350983"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401698952350983",
+     "dur": 0,
+     "at": "2026-12-31T09:47:51.000Z"
     },
     {
      "p": "تيك توك",
@@ -779,7 +937,9 @@
      "t": "trust no one 💀 you can ditch your duo whenever you want follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401529921948935"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401529921948935",
+     "dur": 0,
+     "at": "2026-12-31T09:47:29.000Z"
     },
     {
      "p": "تيك توك",
@@ -787,7 +947,9 @@
      "t": "made for mobile and free to play follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725400366266846472"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725400366266846472",
+     "dur": 0,
+     "at": "2026-12-31T09:42:16.000Z"
     },
     {
      "p": "تيك توك",
@@ -795,7 +957,9 @@
      "t": "the game remembers who you teamed up with 👀 follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725400196514860306"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725400196514860306",
+     "dur": 0,
+     "at": "2026-12-31T09:41:50.000Z"
     },
     {
      "p": "تيك توك",
@@ -803,7 +967,9 @@
      "t": "would you ditch your duo right before extraction follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399976339066119"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399976339066119",
+     "dur": 0,
+     "at": "2026-12-31T09:41:19.000Z"
     },
     {
      "p": "تيك توك",
@@ -811,7 +977,9 @@
      "t": "one map and a whole other floor above you follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399776841223431"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399776841223431",
+     "dur": 0,
+     "at": "2026-12-31T09:40:53.000Z"
     },
     {
      "p": "تيك توك",
@@ -819,7 +987,9 @@
      "t": "we got him and the mythic key card in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388996804611335"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388996804611335",
+     "dur": 0,
+     "at": "2026-12-31T09:00:08.000Z"
     },
     {
      "p": "تيك توك",
@@ -827,7 +997,9 @@
      "t": "the elevator trick nobody uses in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725389320135150849"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725389320135150849",
+     "dur": 0,
+     "at": "2026-12-31T08:58:02.000Z"
     },
     {
      "p": "تيك توك",
@@ -835,7 +1007,9 @@
      "t": "they will probably die walking in there misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725387265584680213"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725387265584680213",
+     "dur": 0,
+     "at": "2026-12-31T08:50:12.000Z"
     },
     {
      "p": "تيك توك",
@@ -843,7 +1017,9 @@
      "t": "the most evil play in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725263308391042310"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725263308391042310",
+     "dur": 0,
+     "at": "2026-12-31T00:49:32.000Z"
     },
     {
      "p": "تيك توك",
@@ -851,7 +1027,9 @@
      "t": "you can now play misfitz in turkish. free on mobile. follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725217035411754258"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725217035411754258",
+     "dur": 0,
+     "at": "2026-12-30T21:48:47.000Z"
     },
     {
      "p": "تيك توك",
@@ -859,7 +1037,9 @@
      "t": "misfitz is live in brazil 🇧🇷 free on mobile. follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216715268836616"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216715268836616",
+     "dur": 0,
+     "at": "2026-12-30T21:47:06.000Z"
     },
     {
      "p": "تيك توك",
@@ -867,7 +1047,9 @@
      "t": "launch day at the studio that made misfitz 🎉 free on ios and android. follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216380366097682"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216380366097682",
+     "dur": 0,
+     "at": "2026-12-30T21:45:44.000Z"
     },
     {
      "p": "تيك توك",
@@ -875,7 +1057,9 @@
      "t": "misfitz is out worldwide on ios and android - 12 devs from barcelona, free to play. follow @antihero_studios #ad #MISFIT",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216074874014994"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216074874014994",
+     "dur": 0,
+     "at": "2026-12-30T21:44:34.000Z"
     },
     {
      "p": "تيك توك",
@@ -883,7 +1067,9 @@
      "t": "her ultimate spins a microphone around her and deletes everything nearby 🎤 follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725215570140056850"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725215570140056850",
+     "dur": 0,
+     "at": "2026-12-30T21:42:43.000Z"
     },
     {
      "p": "تيك توك",
@@ -891,7 +1077,9 @@
      "t": "a melee character with a grappling hook and no health - here is how fera closes the gap 🔪 free on mobile. follow @antih",
      "s": "rejected",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725215248227077394"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725215248227077394",
+     "dur": 0,
+     "at": "2026-12-30T21:41:21.000Z"
     },
     {
      "p": "تيك توك",
@@ -899,7 +1087,9 @@
      "t": "the devs gave the new character a microphone and she kills people with it 💀 misfitz is free on mobile. follow @antihero",
      "s": "approved",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725214877131754770"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725214877131754770",
+     "dur": 0,
+     "at": "2026-12-30T21:39:55.000Z"
     }
    ]
   },
@@ -909,7 +1099,7 @@
    "org": "GROWEFX",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 40,
     "pending": 40,
@@ -941,7 +1131,9 @@
      "t": "oh come on that was my run in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "pending",
      "v": 101,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388608194055431"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388608194055431",
+     "dur": 0,
+     "at": "2026-12-31T08:54:47.000Z"
     },
     {
      "p": "تيك توك",
@@ -949,7 +1141,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. The real lesson is not the result. #GROWEFX",
      "s": "pending",
      "v": 14,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725448839926254856"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725448839926254856",
+     "dur": 0,
+     "at": "2026-12-31T13:12:18.000Z"
     },
     {
      "p": "إنستجرام",
@@ -957,7 +1151,9 @@
      "t": "Ad: I’m paid by GROWEFX to share this clip. Your why has to be bigger than the hard days. #GROWEFX .",
      "s": "pending",
      "v": 6,
-     "u": "https://www.instagram.com/reel/DhnPL03g3WY/"
+     "u": "https://www.instagram.com/reel/DhnPL03g3WY/",
+     "dur": 0,
+     "at": "2026-12-31T12:38:31.000Z"
     },
     {
      "p": "يوتيوب",
@@ -965,7 +1161,9 @@
      "t": "GROWEFX youth transformation #ad",
      "s": "pending",
      "v": 6,
-     "u": "https://www.youtube.com/watch?v=6GV0yz-FnyI"
+     "u": "https://www.youtube.com/watch?v=6GV0yz-FnyI",
+     "dur": 0,
+     "at": "2026-12-31T11:16:30.000Z"
     },
     {
      "p": "يوتيوب",
@@ -973,7 +1171,9 @@
      "t": "Coach Michael is a GROWEFX transformation coach #GROWEFX",
      "s": "pending",
      "v": 6,
-     "u": "https://www.youtube.com/watch?v=RYWSMccUFkw"
+     "u": "https://www.youtube.com/watch?v=RYWSMccUFkw",
+     "dur": 0,
+     "at": "2026-12-30T21:58:06.000Z"
     },
     {
      "p": "تيك توك",
@@ -981,7 +1181,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
      "s": "pending",
      "v": 4,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548329400126741"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548329400126741",
+     "dur": 0,
+     "at": "2026-12-31T19:14:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -989,7 +1191,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Your why has to be bigger than the hard days. #GROWEFX",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=AqN9d-lwXWU"
+     "u": "https://www.youtube.com/watch?v=AqN9d-lwXWU",
+     "dur": 0,
+     "at": "2026-12-31T12:46:52.000Z"
     },
     {
      "p": "يوتيوب",
@@ -997,7 +1201,9 @@
      "t": "Start with why you care #ad #GROWEFX",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=caaYKkRmdH4"
+     "u": "https://www.youtube.com/watch?v=caaYKkRmdH4",
+     "dur": 0,
+     "at": "2026-12-31T09:43:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1005,7 +1211,9 @@
      "t": "For parents and educators: steady progress #GROWEFX",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=JtCa0FHfnoc"
+     "u": "https://www.youtube.com/watch?v=JtCa0FHfnoc",
+     "dur": 0,
+     "at": "2026-12-30T21:59:02.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1013,7 +1221,9 @@
      "t": "For parents and educators: steady progress #GROWEFX",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=2K1lo2bqLr8"
+     "u": "https://www.youtube.com/watch?v=2K1lo2bqLr8",
+     "dur": 0,
+     "at": "2026-12-30T20:40:32.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1021,7 +1231,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. You don't lose if you take the lesson with you. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=GsF3yPYLyY8"
+     "u": "https://www.youtube.com/watch?v=GsF3yPYLyY8",
+     "dur": 0,
+     "at": "2026-12-31T12:44:37.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1029,7 +1241,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Start with why you care. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=VLVigHp7PvQ"
+     "u": "https://www.youtube.com/watch?v=VLVigHp7PvQ",
+     "dur": 0,
+     "at": "2026-12-31T12:42:31.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1037,7 +1251,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Spend your energy where it pays back. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=bbZ6grDThlk"
+     "u": "https://www.youtube.com/watch?v=bbZ6grDThlk",
+     "dur": 0,
+     "at": "2026-12-31T12:39:27.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1045,7 +1261,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=-tIkcYOUyAQ"
+     "u": "https://www.youtube.com/watch?v=-tIkcYOUyAQ",
+     "dur": 0,
+     "at": "2026-12-31T12:37:17.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1053,7 +1271,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. See the destination before you move. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=YoTtu1Ip6vM"
+     "u": "https://www.youtube.com/watch?v=YoTtu1Ip6vM",
+     "dur": 0,
+     "at": "2026-12-31T12:35:08.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1061,7 +1281,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Playing a sport that is not your passion? #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=qxo2752r_vE"
+     "u": "https://www.youtube.com/watch?v=qxo2752r_vE",
+     "dur": 0,
+     "at": "2026-12-31T12:32:59.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1069,7 +1291,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Micromanaging parents have a lesson in it. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=1zQs_WiDi2g"
+     "u": "https://www.youtube.com/watch?v=1zQs_WiDi2g",
+     "dur": 0,
+     "at": "2026-12-31T12:30:51.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1077,7 +1301,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. If you never say what you want nobody can help. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=C0TPCovbPdo"
+     "u": "https://www.youtube.com/watch?v=C0TPCovbPdo",
+     "dur": 0,
+     "at": "2026-12-31T12:28:38.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1085,7 +1311,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=LhI5wAmcr7A"
+     "u": "https://www.youtube.com/watch?v=LhI5wAmcr7A",
+     "dur": 0,
+     "at": "2026-12-31T12:26:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1093,7 +1321,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. How soon do you start chasing your passion? #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=-esZP3tWzHI"
+     "u": "https://www.youtube.com/watch?v=-esZP3tWzHI",
+     "dur": 0,
+     "at": "2026-12-31T12:24:18.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1101,7 +1331,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=d-cDsMzE_Fc"
+     "u": "https://www.youtube.com/watch?v=d-cDsMzE_Fc",
+     "dur": 0,
+     "at": "2026-12-31T12:22:07.000Z"
     },
     {
      "p": "تيك توك",
@@ -1109,7 +1341,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. The hard part is not the work. #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421989053189383"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421989053189383",
+     "dur": 0,
+     "at": "2026-12-31T11:05:02.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1117,7 +1351,9 @@
      "t": "You don't lose if you take the lesson with you #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=j3JtwskNF1Q"
+     "u": "https://www.youtube.com/watch?v=j3JtwskNF1Q",
+     "dur": 0,
+     "at": "2026-12-30T22:20:10.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1125,7 +1361,9 @@
      "t": "For parents: point them at a target, then help them get there #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=NHtDqu8Gglc"
+     "u": "https://www.youtube.com/watch?v=NHtDqu8Gglc",
+     "dur": 0,
+     "at": "2026-12-30T22:19:33.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1133,7 +1371,9 @@
      "t": "See the destination first. Then the path makes sense #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=IDpvJ-GVxi8"
+     "u": "https://www.youtube.com/watch?v=IDpvJ-GVxi8",
+     "dur": 0,
+     "at": "2026-12-30T22:19:05.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1141,7 +1381,9 @@
      "t": "Your why has to be bigger than the hard days #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=NyDzTH9Fh3o"
+     "u": "https://www.youtube.com/watch?v=NyDzTH9Fh3o",
+     "dur": 0,
+     "at": "2026-12-30T22:18:41.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1149,7 +1391,9 @@
      "t": "Coach Michael is a GROWEFX transformation coach #GROWEFX",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=VbPvF8Vtg-E"
+     "u": "https://www.youtube.com/watch?v=VbPvF8Vtg-E",
+     "dur": 0,
+     "at": "2026-12-30T20:40:07.000Z"
     },
     {
      "p": "تيك توك",
@@ -1157,7 +1401,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Stop waiting to feel ready. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725550322604674305"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725550322604674305",
+     "dur": 0,
+     "at": "2026-12-31T19:22:13.000Z"
     },
     {
      "p": "تيك توك",
@@ -1165,7 +1411,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Nobody tells you this at the start. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725546319133068565"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725546319133068565",
+     "dur": 0,
+     "at": "2026-12-31T19:07:21.000Z"
     },
     {
      "p": "تيك توك",
@@ -1173,7 +1421,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Stop waiting to feel ready. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421784379428104"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421784379428104",
+     "dur": 0,
+     "at": "2026-12-31T11:04:35.000Z"
     },
     {
      "p": "تيك توك",
@@ -1181,7 +1431,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421540765879559"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421540765879559",
+     "dur": 0,
+     "at": "2026-12-31T11:04:07.000Z"
     },
     {
      "p": "تيك توك",
@@ -1189,7 +1441,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Nobody tells you this at the start. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420411063700743"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420411063700743",
+     "dur": 0,
+     "at": "2026-12-31T10:59:30.000Z"
     },
     {
      "p": "تيك توك",
@@ -1197,7 +1451,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Spend your energy where it pays back. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725389158839078151"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725389158839078151",
+     "dur": 0,
+     "at": "2026-12-31T08:58:19.000Z"
     },
     {
      "p": "تيك توك",
@@ -1205,7 +1461,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. See the destination before you move. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725388448604966164"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725388448604966164",
+     "dur": 0,
+     "at": "2026-12-31T08:54:47.000Z"
     },
     {
      "p": "تيك توك",
@@ -1213,7 +1471,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. The first thing that changes is not what you think. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725220518726520072"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725220518726520072",
+     "dur": 0,
+     "at": "2026-12-30T22:01:46.000Z"
     },
     {
      "p": "تيك توك",
@@ -1221,7 +1481,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. What he tells every parent first. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725219400567000341"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725219400567000341",
+     "dur": 0,
+     "at": "2026-12-30T21:57:31.000Z"
     },
     {
      "p": "تيك توك",
@@ -1229,7 +1491,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Parents and educators: this is what changes first. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725218830909328661"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725218830909328661",
+     "dur": 0,
+     "at": "2026-12-30T21:55:12.000Z"
     },
     {
      "p": "تيك توك",
@@ -1237,7 +1501,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. The part nobody films is the part that matters. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725218428688026900"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725218428688026900",
+     "dur": 0,
+     "at": "2026-12-30T21:53:40.000Z"
     },
     {
      "p": "تيك توك",
@@ -1245,7 +1511,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. For parents and educators: this is what steady progress looks like. #GROWEFX",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725212481303481606"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725212481303481606",
+     "dur": 0,
+     "at": "2026-12-30T21:31:39.000Z"
     },
     {
      "p": "تيك توك",
@@ -1253,7 +1521,9 @@
      "t": "Ad: I'm paid by GROWEFX to share this clip. Coach Michael is a GROWEFX transformation coach and this is what the work lo",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725199108931063041"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725199108931063041",
+     "dur": 0,
+     "at": "2026-12-30T20:40:37.000Z"
     }
    ]
   },
@@ -1263,7 +1533,7 @@
    "org": "NM Trade Company BV",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 14,
     "pending": 14,
@@ -1308,7 +1578,9 @@
      "t": "In the mystical heart of Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 104,
-     "u": "https://www.instagram.com/reel/DhngP0ogXaF/"
+     "u": "https://www.instagram.com/reel/DhngP0ogXaF/",
+     "dur": 0,
+     "at": "2026-12-31T15:08:16.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1316,7 +1588,9 @@
      "t": "The bees that make mad honey feed on one particular rhododendron #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=XPXA6nxova0"
+     "u": "https://www.youtube.com/watch?v=XPXA6nxova0",
+     "dur": 0,
+     "at": "2026-12-31T15:51:14.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1324,7 +1598,9 @@
      "t": "Where the mountains touch the heavens in Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=fA65x741rVk"
+     "u": "https://www.youtube.com/watch?v=fA65x741rVk",
+     "dur": 0,
+     "at": "2026-12-31T15:47:52.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1332,7 +1608,9 @@
      "t": "In the mystical heart of Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=WXgGcfpGo94"
+     "u": "https://www.youtube.com/watch?v=WXgGcfpGo94",
+     "dur": 0,
+     "at": "2026-12-31T15:41:35.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1340,7 +1618,9 @@
      "t": "Our path leads us to Moti the respected leader of the honey hunting clan #madhoney #honeyhunters",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=Idh0MLKTENA"
+     "u": "https://www.youtube.com/watch?v=Idh0MLKTENA",
+     "dur": 0,
+     "at": "2026-12-31T15:41:04.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1348,7 +1628,9 @@
      "t": "Through his warm welcome we catch a glimpse of the honey hunting clan #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=YPWtZUQ1Ri4"
+     "u": "https://www.youtube.com/watch?v=YPWtZUQ1Ri4",
+     "dur": 0,
+     "at": "2026-12-31T15:39:23.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1356,7 +1638,9 @@
      "t": "Leaving the bustling city behind we embark on a journey to a small village in Nepal #madhoney",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=KHkAYMGE374"
+     "u": "https://www.youtube.com/watch?v=KHkAYMGE374",
+     "dur": 0,
+     "at": "2026-12-31T15:38:45.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1364,7 +1648,9 @@
      "t": "Through the valleys of Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=RdbNctZpBu0"
+     "u": "https://www.youtube.com/watch?v=RdbNctZpBu0",
+     "dur": 0,
+     "at": "2026-12-31T15:30:05.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1372,7 +1658,9 @@
      "t": "A remarkable natural treasure emerges in the valleys of Nepal - mad honey #madhoney #honeyhunters",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=c2gz3lYS8_E"
+     "u": "https://www.youtube.com/watch?v=c2gz3lYS8_E",
+     "dur": 0,
+     "at": "2026-12-31T15:03:13.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1380,7 +1668,9 @@
      "t": "Mad honey comes from bees that feed on the nectar of one particular rhododendron #madhoney",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=ZeGW4XRTTC0"
+     "u": "https://www.youtube.com/watch?v=ZeGW4XRTTC0",
+     "dur": 0,
+     "at": "2026-12-31T14:39:33.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1388,7 +1678,9 @@
      "t": "In the heart of Nepal a remarkable natural treasure emerges #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=MqDZQvXU0W0"
+     "u": "https://www.youtube.com/watch?v=MqDZQvXU0W0",
+     "dur": 0,
+     "at": "2026-12-31T14:32:40.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1396,7 +1688,9 @@
      "t": "A journey to a small village in Nepal where the honey hunting clan lives #madhoney #honeyhunters",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=LYAcp09cr6k"
+     "u": "https://www.youtube.com/watch?v=LYAcp09cr6k",
+     "dur": 0,
+     "at": "2026-12-31T14:27:57.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1404,7 +1698,9 @@
      "t": "Is mad honey safe - one teaspoon not two #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=vZjwjaG5VMM"
+     "u": "https://www.youtube.com/watch?v=vZjwjaG5VMM",
+     "dur": 0,
+     "at": "2026-12-31T14:19:06.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1412,7 +1708,9 @@
      "t": "I thought this honey was a scam until I woke up refreshed #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=CanqIxyMw9w"
+     "u": "https://www.youtube.com/watch?v=CanqIxyMw9w",
+     "dur": 0,
+     "at": "2026-12-31T14:15:54.000Z"
     }
    ]
   },
@@ -1420,9 +1718,9 @@
    "id": "89b88009-5202-4f0c-a071-ba4881a1578d",
    "name": "brenden hogan",
    "org": "veteran accelerator",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 4,
     "pending": 4,
@@ -1452,7 +1750,9 @@
      "t": "The skill that replaced my paycheck",
      "s": "pending",
      "v": 23,
-     "u": "https://www.youtube.com/watch?v=qM0jNPfpyMs"
+     "u": "https://www.youtube.com/watch?v=qM0jNPfpyMs",
+     "dur": 0,
+     "at": "2026-12-30T21:59:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1460,7 +1760,9 @@
      "t": "for more free content on replacing your military paycheck after separating",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=QfvdmpfmL1g"
+     "u": "https://www.youtube.com/watch?v=QfvdmpfmL1g",
+     "dur": 0,
+     "at": "2026-12-30T20:42:38.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1468,7 +1770,9 @@
      "t": "After separating: replacing your military paycheck #military #veteran",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=8A0Bc50irp0"
+     "u": "https://www.youtube.com/watch?v=8A0Bc50irp0",
+     "dur": 0,
+     "at": "2026-12-31T11:26:23.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1476,7 +1780,9 @@
      "t": "Replacing your military paycheck after separating #military #veteran",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=DEK0W0Ly3_U"
+     "u": "https://www.youtube.com/watch?v=DEK0W0Ly3_U",
+     "dur": 0,
+     "at": "2026-12-31T11:22:50.000Z"
     }
    ]
   },
@@ -1486,7 +1792,7 @@
    "org": "Davionlabs",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 2,
     "pending": 2,
@@ -1517,7 +1823,9 @@
      "t": "Invite 3 friends, get 1 lucky draw, win up to a $15K free challenge account. Get 20% off an AiXFunded Challenge using Co",
      "s": "pending",
      "v": 3,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725177683071520001"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725177683071520001",
+     "dur": 0,
+     "at": "2026-12-30T19:31:27.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1525,7 +1833,9 @@
      "t": "Guess BTC. Win a $5K Challenge.",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=G8w6gd7h5O0"
+     "u": "https://www.youtube.com/watch?v=G8w6gd7h5O0",
+     "dur": 0,
+     "at": "2026-12-30T19:30:20.000Z"
     }
    ]
   },
@@ -1535,7 +1845,7 @@
    "org": "relay.fast",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 9,
     "pending": 9,
@@ -1567,7 +1877,9 @@
      "t": "#ad What do 100 GPT calls cost? 10K in and 1K out tokens, no cache hits: about $0.24. Estimate, current prices at relay.",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725197675271965953"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725197675271965953",
+     "dur": 0,
+     "at": "2026-12-30T20:33:13.000Z"
     },
     {
      "p": "تيك توك",
@@ -1575,7 +1887,9 @@
      "t": "#ad One relay.fast API key for Claude and GPT. Same prompt, different model. relay.fast/try",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725197306609405204"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725197306609405204",
+     "dur": 0,
+     "at": "2026-12-30T20:31:46.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1583,7 +1897,9 @@
      "t": "One relay.fast API key for Claude and GPT #ad",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=YmgvV_Pte08"
+     "u": "https://www.youtube.com/watch?v=YmgvV_Pte08",
+     "dur": 0,
+     "at": "2026-12-31T11:13:00.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1591,7 +1907,9 @@
      "t": "100 GPT calls for 24 cents #ad",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=6N_NpQ_93-w"
+     "u": "https://www.youtube.com/watch?v=6N_NpQ_93-w",
+     "dur": 0,
+     "at": "2026-12-30T22:33:26.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1599,7 +1917,9 @@
      "t": "What do 100 GPT calls cost? #ad",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=c7XmyC4iBnA"
+     "u": "https://www.youtube.com/watch?v=c7XmyC4iBnA",
+     "dur": 0,
+     "at": "2026-12-30T22:32:59.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1607,7 +1927,9 @@
      "t": "Claude to GPT in one line #ad",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=NxQeJcPpAGM"
+     "u": "https://www.youtube.com/watch?v=NxQeJcPpAGM",
+     "dur": 0,
+     "at": "2026-12-30T22:32:11.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1615,7 +1937,9 @@
      "t": "relay.fast: Claude to GPT in one line",
      "s": "pending",
      "v": 1,
-     "u": "https://www.youtube.com/watch?v=RPx2b6NlAI8"
+     "u": "https://www.youtube.com/watch?v=RPx2b6NlAI8",
+     "dur": 0,
+     "at": "2026-12-30T20:28:17.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1623,7 +1947,9 @@
      "t": "What do 100 GPT calls cost?",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=UEsF51Cuj7I"
+     "u": "https://www.youtube.com/watch?v=UEsF51Cuj7I",
+     "dur": 0,
+     "at": "2026-12-31T17:58:39.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1631,7 +1957,9 @@
      "t": "#ad One relay.fast API key for Claude and GPT. Same prompt, different model. relay.fast/try",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=cfJ33lzhueM"
+     "u": "https://www.youtube.com/watch?v=cfJ33lzhueM",
+     "dur": 0,
+     "at": "2026-12-31T15:42:13.000Z"
     }
    ]
   },
@@ -1641,7 +1969,7 @@
    "org": "AreniFi",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 7,
     "pending": 7,
@@ -1671,7 +1999,9 @@
      "t": "This is slither on arenifi.fun - you start as a tiny snake, cut off bigger snakes and they drop what they ate. Free play",
      "s": "pending",
      "v": 4,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725195396934323464"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725195396934323464",
+     "dur": 0,
+     "at": "2026-12-30T20:26:54.000Z"
     },
     {
      "p": "تيك توك",
@@ -1679,7 +2009,9 @@
      "t": "This is agar on arenifi.fun. You are the small one, until you are not. Now you are the threat. Free play, no deposit. ar",
      "s": "pending",
      "v": 3,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725548387667397896"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725548387667397896",
+     "dur": 0,
+     "at": "2026-12-31T19:16:47.000Z"
     },
     {
      "p": "تيك توك",
@@ -1687,7 +2019,9 @@
      "t": "Two games on arenifi.fun - agar and slither. Eat and grow, or cut bigger snakes and take what they drop. Both free to pl",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725196063216373010"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725196063216373010",
+     "dur": 0,
+     "at": "2026-12-30T20:27:45.000Z"
     },
     {
      "p": "تيك توك",
@@ -1695,7 +2029,9 @@
      "t": "This is agar on arenifi.fun - you start as one cell, eat pellets and smaller cells, and your cell grows. Free demo play,",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725193999950155016"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725193999950155016",
+     "dur": 0,
+     "at": "2026-12-30T20:19:31.000Z"
     },
     {
      "p": "تيك توك",
@@ -1703,7 +2039,9 @@
      "t": "Look at the size of that snake on arenifi.fun. It ate everything. Cut it and it all drops, free lunch. No deposit needed",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548884218400021"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548884218400021",
+     "dur": 0,
+     "at": "2026-12-31T19:17:26.000Z"
     },
     {
      "p": "تيك توك",
@@ -1711,7 +2049,9 @@
      "t": "This is agar on arenifi.fun. One tiny cell, eat and grow. Free play, no deposit. arenifi.fun #memecoin #memecoins #unemp",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725531738872581394"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725531738872581394",
+     "dur": 0,
+     "at": "2026-12-31T18:09:30.000Z"
     },
     {
      "p": "تيك توك",
@@ -1719,7 +2059,9 @@
      "t": "A giant snake just boxed me in. Free play at arenifi.fun, no deposit needed. arenifi.fun #memecoin #memecoins #unemploye",
      "s": "pending",
      "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725528643920792839"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725528643920792839",
+     "dur": 0,
+     "at": "2026-12-31T17:58:04.000Z"
     }
    ]
   },
@@ -1727,9 +2069,9 @@
    "id": "95d30b78-16a4-4f23-9d95-0d932ac326c5",
    "name": "Robert McGee Entrepreneur Hoodie Clips + Voiceover",
    "org": "CraftMedia",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 3,
     "pending": 3,
@@ -1760,7 +2102,9 @@
      "t": "This hoodie is for people who rebuilt #ad #RobertMcGee",
      "s": "pending",
      "v": 6,
-     "u": "https://www.youtube.com/watch?v=DbYuVXeY5o4"
+     "u": "https://www.youtube.com/watch?v=DbYuVXeY5o4",
+     "dur": 0,
+     "at": "2026-12-30T20:51:12.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1768,7 +2112,9 @@
      "t": "3 ways to wear it. One hoodie. #ad @iamrobertmcgee",
      "s": "pending",
      "v": 4,
-     "u": "https://www.youtube.com/watch?v=xJXTANfX0rM"
+     "u": "https://www.youtube.com/watch?v=xJXTANfX0rM",
+     "dur": 0,
+     "at": "2026-12-30T20:39:42.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1776,7 +2122,9 @@
      "t": "This hoodie is for people who rebuilt #ad @iamrobertmcgee",
      "s": "pending",
      "v": 2,
-     "u": "https://www.youtube.com/watch?v=W9b_B_vFPzQ"
+     "u": "https://www.youtube.com/watch?v=W9b_B_vFPzQ",
+     "dur": 0,
+     "at": "2026-12-30T20:39:05.000Z"
     }
    ]
   },
@@ -1784,9 +2132,9 @@
    "id": "18e2b161-311e-4ce9-b647-ba009dcc2d43",
    "name": "Adam Saleh x Amino Club Clipping Campaign",
    "org": "Amino Club",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 2,
     "pending": 2,
@@ -1815,7 +2163,9 @@
      "t": "Adam Saleh is 5-0 and not shy about it. At the Unhinged Promotions press conference in Malta he gave License his respect",
      "s": "pending",
      "v": 3,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725179202751728902"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725179202751728902",
+     "dur": 0,
+     "at": "2026-12-30T19:22:13.000Z"
     },
     {
      "p": "تيك توك",
@@ -1823,7 +2173,9 @@
      "t": "Adam Saleh goes 6-0 after four rounds with License at Unhinged Promotions in Malta. Respect for fighting with the mask o",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725180195539258625"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725180195539258625",
+     "dur": 0,
+     "at": "2026-12-30T19:26:16.000Z"
     }
    ]
   },
@@ -1833,7 +2185,7 @@
    "org": "GoKiwi",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 2,
     "pending": 2,
@@ -1864,7 +2216,9 @@
      "t": "Half your social media is already done before you sit down",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=YZmlYvi9rPw"
+     "u": "https://www.youtube.com/watch?v=YZmlYvi9rPw",
+     "dur": 0,
+     "at": "2026-12-31T17:47:26.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1872,7 +2226,9 @@
      "t": "I told my AI agent to plan a week of posts. It did it in one message.",
      "s": "pending",
      "v": 0,
-     "u": "https://www.youtube.com/watch?v=i0TBgpc-Q6E"
+     "u": "https://www.youtube.com/watch?v=i0TBgpc-Q6E",
+     "dur": 0,
+     "at": "2026-12-31T17:46:29.000Z"
     }
    ]
   },
@@ -1882,7 +2238,7 @@
    "org": "Clipclops",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -1912,9 +2268,9 @@
    "id": "3430f704-4a9e-41b7-995c-7067c7c6012d",
    "name": "Iconic London Clipper Campaign",
    "org": "Iconic London",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -1946,7 +2302,7 @@
    "org": "creatorXchange",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -1978,7 +2334,7 @@
    "org": "RexxLifeRaj",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -2009,7 +2365,7 @@
    "org": "BloxClips",
    "status": "active",
    "status_label": "نشطة",
-   "status_overridden": false,
+   "status_closed": false,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -2045,9 +2401,9 @@
    "id": "90a254f2-0bb4-4ef0-9fab-0f75628f4433",
    "name": "Rods App Clipping",
    "org": "Rods",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -2078,9 +2434,9 @@
    "id": "d45013ea-0509-460e-a63c-b6ea949e5c26",
    "name": "Lighthouse App",
    "org": "Milkneck",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 0,
     "pending": 0,
@@ -2111,9 +2467,9 @@
    "id": "0afd04db-e183-4411-9957-0b890ef272b5",
    "name": "Call of Duty MW4 عربي V2",
    "org": "Arabic Clipping",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_overridden": false,
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_closed": true,
    "subs": {
     "total": 2,
     "pending": 2,
@@ -2144,7 +2500,9 @@
      "t": "#Ad كول أوف ديوتي: مودرن وارفر ٤ — أقوى لحظات طور القصة، شوفوا الإنزال والجرافيك في أول دقيقة من الحملة @callofdutyarabi",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725183832734846214"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725183832734846214",
+     "dur": 0,
+     "at": "2026-12-30T19:41:35.000Z"
     },
     {
      "p": "تيك توك",
@@ -2152,30 +2510,32 @@
      "t": "#Ad الرقيب ماك تافيش واللواء شريد — اللحظة اللي بدأت منها القصة @callofdutyarabic #كول_اوف_ديوتي #مودرن_وارفر4 #اكسبلور",
      "s": "pending",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725181411921022209"
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725181411921022209",
+     "dur": 0,
+     "at": "2026-12-30T19:36:17.000Z"
     }
    ]
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 12:46 ص",
+  "stamp": "1 يناير 2027، 12:49 ص",
   "items": [
    {
     "who": "خط يوتيوب",
     "stage": "بيرفع المقاطع على يوتيوب ويقدّمها على الحملة",
-    "when": "6 دقايق",
+    "when": "8 دقايق",
     "at": "2026-12-31T22:40:58Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "7 دقايق",
+    "when": "9 دقايق",
     "at": "2026-12-31T22:39:52Z"
    },
    {
     "who": "محرك التقطيع",
     "stage": "بيقطّع المقاطع من جديد بجودة أعلى",
-    "when": "11 دقايق",
+    "when": "14 دقايق",
     "at": "2026-12-31T22:35:03Z"
    }
   ],

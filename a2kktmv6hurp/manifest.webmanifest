@@ -1,0 +1,19 @@
+{
+  "name": "لوحة المحتوى — Content Rewards",
+  "short_name": "لوحة المحتوى",
+  "description": "أرقام حملات Content Rewards وأرباحها في صفحة واحدة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/rewards/a2kktmv6hurp/",
+  "scope": "/rewards/a2kktmv6hurp/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

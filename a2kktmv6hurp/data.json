@@ -1,0 +1,685 @@
+{
+ "refreshed_at": "2026-12-31T17:38:35+02:00",
+ "refreshed_at_cairo": "31 ديسمبر 2026، 5:38 م",
+ "source": "contentrewards.com — ahmedh-5ich",
+ "currency": "USD",
+ "totals": {
+  "submissions": 135,
+  "pending": 97,
+  "approved": 2,
+  "rejected": 36,
+  "views": 2771,
+  "earnings": 4.64
+ },
+ "campaigns": [
+  {
+   "id": "d425dd80-81d0-41ca-8d1e-b9a91660fd62",
+   "name": "MoorHouse Media Network - $2.50 CPM",
+   "org": "MoorHouse",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 24,
+    "pending": 24,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 762,
+   "rate_label": "$2.50/1K",
+   "top_rate": 2.5,
+   "rate_groups": [
+    {
+     "rate": 2.5,
+     "cap": 250.0,
+     "platforms": [
+      "تيك توك",
+      "يوتيوب",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $250 لكل مقطع",
+   "cap": 250.0,
+   "earnings": 1.91
+  },
+  {
+   "id": "8b128705-3120-4e59-b8bb-03f21ed87567",
+   "name": "Alvaro Gellings | Founder Journey Clips",
+   "org": "DayOne Performance GmbH",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 4,
+    "pending": 4,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 1153,
+   "rate_label": "$1.50/1K",
+   "top_rate": 1.5,
+   "rate_groups": [
+    {
+     "rate": 1.5,
+     "cap": 150.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $150 لكل مقطع",
+   "cap": 150.0,
+   "earnings": 1.73
+  },
+  {
+   "id": "efcdffcc-d036-4553-97eb-b85f5adb5b84",
+   "name": "MISFITZ Clipping | $1,000 Budget",
+   "org": "Clipping Collective",
+   "status": "paused",
+   "status_label": "متوقفة",
+   "status_overridden": true,
+   "subs": {
+    "total": 38,
+    "pending": 0,
+    "approved": 2,
+    "rejected": 36
+   },
+   "views": 655,
+   "rate_label": "$1.00/1K",
+   "top_rate": 1.0,
+   "rate_groups": [
+    {
+     "rate": 1.0,
+     "cap": 150.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $150 لكل مقطع",
+   "cap": 150.0,
+   "earnings": 0.65
+  },
+  {
+   "id": "4009072a-5246-4f8e-817b-01f4692fa714",
+   "name": "GROWEFX Youth Clips: $1.50 per 1,000 views",
+   "org": "GROWEFX",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 37,
+    "pending": 37,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 135,
+   "rate_label": "$1.50/1K",
+   "top_rate": 1.5,
+   "rate_groups": [
+    {
+     "rate": 1.5,
+     "cap": 150.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب",
+      "فيسبوك"
+     ]
+    }
+   ],
+   "cap_label": "حد $150 لكل مقطع",
+   "cap": 150.0,
+   "earnings": 0.2
+  },
+  {
+   "id": "89b88009-5202-4f0c-a071-ba4881a1578d",
+   "name": "brenden hogan",
+   "org": "veteran accelerator",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 4,
+    "pending": 4,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 27,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 1000.0,
+     "platforms": [
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $1,000 لكل مقطع",
+   "cap": 1000.0,
+   "earnings": 0.05
+  },
+  {
+   "id": "1d090688-1f4c-4ba0-bb1f-c75469e9b5fa",
+   "name": "AiXfunded",
+   "org": "Davionlabs",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 2,
+    "pending": 2,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 5,
+   "rate_label": "$6.00/1K",
+   "top_rate": 6.0,
+   "rate_groups": [
+    {
+     "rate": 6.0,
+     "cap": 100.0,
+     "platforms": [
+      "يوتيوب",
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.03
+  },
+  {
+   "id": "5815c657-e891-4e4e-a342-95e7af1f0af3",
+   "name": "Claude to GPT in one line | relay.fast",
+   "org": "relay.fast",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 7,
+    "pending": 7,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 9,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 100.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب",
+      "إكس"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.02
+  },
+  {
+   "id": "95d30b78-16a4-4f23-9d95-0d932ac326c5",
+   "name": "Robert McGee Entrepreneur Hoodie Clips + Voiceover",
+   "org": "CraftMedia",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 3,
+    "pending": 3,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 8,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 100.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.02
+  },
+  {
+   "id": "e7e25ca8-6773-4ae5-a853-8bc52d7b125b",
+   "name": "AreniFi Clipping campaign (FREE)",
+   "org": "AreniFi",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 3,
+    "pending": 3,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 8,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 300.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $300 لكل مقطع",
+   "cap": 300.0,
+   "earnings": 0.02
+  },
+  {
+   "id": "18e2b161-311e-4ce9-b647-ba009dcc2d43",
+   "name": "Adam Saleh x Amino Club Clipping Campaign",
+   "org": "Amino Club",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 2,
+    "pending": 2,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 5,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 200.0,
+     "platforms": [
+      "تيك توك"
+     ]
+    }
+   ],
+   "cap_label": "حد $200 لكل مقطع",
+   "cap": 200.0,
+   "earnings": 0.01
+  },
+  {
+   "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
+   "name": "Cloud Girl Movie Clipping",
+   "org": "Eclipse",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 1,
+    "pending": 1,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$5.00/1K",
+   "top_rate": 5.0,
+   "rate_groups": [
+    {
+     "rate": 5.0,
+     "cap": 750.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $750 لكل مقطع",
+   "cap": 750.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "5bb28eb0-96bd-4944-a97e-86602bada394",
+   "name": "GoKiwi: let your AI agent run your social media",
+   "org": "GoKiwi",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$3.50/1K",
+   "top_rate": 3.5,
+   "rate_groups": [
+    {
+     "rate": 3.5,
+     "cap": 150.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $150 لكل مقطع",
+   "cap": 150.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "baa092b2-25bc-4883-82eb-7c55cf9e8dc8",
+   "name": "Clipclops's Campaign",
+   "org": "Clipclops",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$3.00/1K",
+   "top_rate": 3.0,
+   "rate_groups": [
+    {
+     "rate": 3.0,
+     "cap": 100.0,
+     "platforms": [
+      "يوتيوب",
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "3430f704-4a9e-41b7-995c-7067c7c6012d",
+   "name": "Iconic London Clipper Campaign",
+   "org": "Iconic London",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 100.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "name": "Kim Constable · FAN PAGE CLIPPING",
+   "org": "creatorXchange",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$2.00/1K",
+   "top_rate": 2.0,
+   "rate_groups": [
+    {
+     "rate": 2.0,
+     "cap": 250.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $250 لكل مقطع",
+   "cap": 250.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "488d8a64-6c64-446d-8038-b74001934705",
+   "name": "Mad Honey Hunters of the Himalayas – Clips",
+   "org": "NM Trade Company BV",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 8,
+    "pending": 8,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$0.70–$1.50/1K",
+   "top_rate": 1.5,
+   "rate_groups": [
+    {
+     "rate": 1.5,
+     "cap": 500.0,
+     "platforms": [
+      "تيك توك"
+     ]
+    },
+    {
+     "rate": 1.0,
+     "cap": 500.0,
+     "platforms": [
+      "إنستجرام",
+      "يوتيوب",
+      "فيسبوك"
+     ]
+    },
+    {
+     "rate": 0.7,
+     "cap": 500.0,
+     "platforms": [
+      "إكس"
+     ]
+    }
+   ],
+   "cap_label": "حد $500 لكل مقطع",
+   "cap": 500.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "9044579d-fef2-4de7-aded-b86ac8e4f5bd",
+   "name": "$1K RexxLife Raj \"Handful of Diamond Rings\" GTA 6",
+   "org": "RexxLifeRaj",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$1.50/1K",
+   "top_rate": 1.5,
+   "rate_groups": [
+    {
+     "rate": 1.5,
+     "cap": 75.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $75 لكل مقطع",
+   "cap": 75.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
+   "name": "Basic Clipping",
+   "org": "BloxClips",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$0.50–$1.00/1K",
+   "top_rate": 1.0,
+   "rate_groups": [
+    {
+     "rate": 1.0,
+     "cap": 1000.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام"
+     ]
+    },
+    {
+     "rate": 0.5,
+     "cap": 500.0,
+     "platforms": [
+      "يوتيوب"
+     ]
+    }
+   ],
+   "cap_label": "حد $500–$1,000 لكل مقطع",
+   "cap": 1000.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+   "name": "Rods App Clipping",
+   "org": "Rods",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$1.00/1K",
+   "top_rate": 1.0,
+   "rate_groups": [
+    {
+     "rate": 1.0,
+     "cap": 400.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب",
+      "فيسبوك"
+     ]
+    }
+   ],
+   "cap_label": "حد $400 لكل مقطع",
+   "cap": 400.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "d45013ea-0509-460e-a63c-b6ea949e5c26",
+   "name": "Lighthouse App",
+   "org": "Milkneck",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 0,
+   "rate_label": "$1.00/1K",
+   "top_rate": 1.0,
+   "rate_groups": [
+    {
+     "rate": 1.0,
+     "cap": 100.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "يوتيوب",
+      "فيسبوك"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.0
+  },
+  {
+   "id": "0afd04db-e183-4411-9957-0b890ef272b5",
+   "name": "Call of Duty MW4 عربي V2",
+   "org": "Arabic Clipping",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_overridden": false,
+   "subs": {
+    "total": 2,
+    "pending": 2,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 4,
+   "rate_label": "$0.80/1K",
+   "top_rate": 0.8,
+   "rate_groups": [
+    {
+     "rate": 0.8,
+     "cap": 100.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام",
+      "إكس"
+     ]
+    }
+   ],
+   "cap_label": "حد $100 لكل مقطع",
+   "cap": 100.0,
+   "earnings": 0.0
+  }
+ ]
+}

@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2027-01-01T00:49:05+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 12:49 ص",
+ "refreshed_at": "2027-01-01T01:17:25+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 1:17 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 180,
-  "pending": 141,
+  "submissions": 181,
+  "pending": 142,
   "approved": 3,
   "rejected": 36,
-  "views": 3150,
-  "earnings": 5.68
+  "views": 3178,
+  "earnings": 5.72
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 811,
+   "views": 817,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 2.03,
+   "earnings": 2.04,
    "clips": [
     {
      "p": "يوتيوب",
@@ -50,7 +50,7 @@
      "s": "pending",
      "v": 736,
      "u": "https://www.youtube.com/watch?v=Pnv814Xd2a4",
-     "dur": 0,
+     "dur": 29,
      "at": "2026-12-30T19:33:22.000Z"
     },
     {
@@ -60,8 +60,18 @@
      "s": "pending",
      "v": 40,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725416711830244629",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T10:47:06.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Instability is one of the biggest fears from a lot of girls and a lot of women. @AugustMoor",
+     "s": "pending",
+     "v": 7,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725515338888088852",
+     "dur": 15,
+     "at": "2026-12-31T17:14:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -70,7 +80,7 @@
      "s": "pending",
      "v": 7,
      "u": "https://www.youtube.com/watch?v=95LQoNDycsg",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T11:51:53.000Z"
     },
     {
@@ -80,7 +90,7 @@
      "s": "pending",
      "v": 6,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420204657773831",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-31T10:58:58.000Z"
     },
     {
@@ -90,7 +100,7 @@
      "s": "pending",
      "v": 4,
      "u": "https://www.youtube.com/watch?v=uGSIbttxrgM",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-30T19:20:01.000Z"
     },
     {
@@ -100,7 +110,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=XBFIwWgK0ik",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-31T12:16:43.000Z"
     },
     {
@@ -110,7 +120,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=AUMZDrL9joA",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-31T12:14:33.000Z"
     },
     {
@@ -120,7 +130,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=_l-6LHGcvAw",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T12:11:48.000Z"
     },
     {
@@ -130,7 +140,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=nIARBJDGV6Q",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T11:46:19.000Z"
     },
     {
@@ -140,7 +150,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=9fTvNapXnAU",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T11:41:40.000Z"
     },
     {
@@ -150,7 +160,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=UOuRvyLN0Wg",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T11:35:37.000Z"
     },
     {
@@ -160,7 +170,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725411030070791445",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T10:24:40.000Z"
     },
     {
@@ -170,18 +180,8 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725185029688708358",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-30T19:46:35.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Instability is one of the biggest fears from a lot of girls and a lot of women. @AugustMoor",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725515338888088852",
-     "dur": 0,
-     "at": "2026-12-31T17:14:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -190,7 +190,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=eoBvg8iP9Es",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T11:31:19.000Z"
     },
     {
@@ -200,7 +200,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725522514889280789",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T17:33:56.000Z"
     },
     {
@@ -210,7 +210,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725521494939323668",
-     "dur": 0,
+     "dur": 21,
      "at": "2026-12-31T17:29:52.000Z"
     },
     {
@@ -220,7 +220,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725520503275851060",
-     "dur": 0,
+     "dur": 10,
      "at": "2026-12-31T17:26:12.000Z"
     },
     {
@@ -230,7 +230,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-31T17:23:26.000Z"
     },
     {
@@ -240,7 +240,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725518605680430354",
-     "dur": 0,
+     "dur": 12,
      "at": "2026-12-31T17:19:03.000Z"
     },
     {
@@ -250,7 +250,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725498925951601941",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-31T16:02:51.000Z"
     },
     {
@@ -260,7 +260,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725414276831202580",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T11:00:25.000Z"
     },
     {
@@ -270,7 +270,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417265499294982",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T10:59:55.000Z"
     },
     {
@@ -280,7 +280,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417536002592001",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-31T10:49:01.000Z"
     },
     {
@@ -290,7 +290,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725406903949397254",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T10:10:09.000Z"
     },
     {
@@ -300,7 +300,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725404812921163060",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T10:09:50.000Z"
     },
     {
@@ -310,7 +310,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228425539079432",
-     "dur": 0,
+     "dur": 26,
      "at": "2026-12-30T22:34:20.000Z"
     },
     {
@@ -320,7 +320,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228765755854088",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T22:33:50.000Z"
     },
     {
@@ -330,7 +330,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725228095896030472",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T22:31:11.000Z"
     },
     {
@@ -340,7 +340,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725227411389861127",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T22:29:48.000Z"
     },
     {
@@ -350,7 +350,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725183472049966388",
-     "dur": 0,
+     "dur": 28,
      "at": "2026-12-30T19:38:46.000Z"
     }
    ]
@@ -368,7 +368,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1167,
+   "views": 1170,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -393,7 +393,7 @@
      "s": "pending",
      "v": 1128,
      "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-30T18:11:45.000Z"
     },
     {
@@ -403,7 +403,7 @@
      "s": "pending",
      "v": 22,
      "u": "https://www.youtube.com/watch?v=IZ63AAZ-t-Y",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-30T18:32:58.000Z"
     },
     {
@@ -413,7 +413,7 @@
      "s": "pending",
      "v": 10,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725529429350403346",
-     "dur": 0,
+     "dur": 29,
      "at": "2026-12-31T18:00:56.000Z"
     },
     {
@@ -421,10 +421,20 @@
      "a": "Dictarico",
      "t": "Nobody knows what you're going through. Keep working. Alvaro Gellings @alvarogellings",
      "s": "pending",
-     "v": 2,
+     "v": 3,
      "u": "https://www.youtube.com/watch?v=ke6rhMhcRx4",
-     "dur": 0,
+     "dur": 30,
      "at": "2026-12-31T16:15:44.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "You could be the richest person on earth. Alvaro Gellings @alvarogellings",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=hLh0zjYAyAA",
+     "dur": 39,
+     "at": "2026-12-31T16:26:22.000Z"
     },
     {
      "p": "تيك توك",
@@ -433,7 +443,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725171681802702086",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-30T18:53:01.000Z"
     },
     {
@@ -443,7 +453,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725170535025495297",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-30T18:49:34.000Z"
     },
     {
@@ -453,7 +463,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530126431046920",
-     "dur": 0,
+     "dur": 31,
      "at": "2026-12-31T18:03:30.000Z"
     },
     {
@@ -463,7 +473,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725530709997210881",
-     "dur": 0,
+     "dur": 23,
      "at": "2026-12-31T18:05:39.000Z"
     },
     {
@@ -473,7 +483,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725527893123665170",
-     "dur": 0,
+     "dur": 27,
      "at": "2026-12-31T17:54:50.000Z"
     },
     {
@@ -483,7 +493,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725527358396058888",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-31T17:52:49.000Z"
     },
     {
@@ -493,7 +503,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725526851367537927",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-31T17:50:50.000Z"
     },
     {
@@ -503,7 +513,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725526162822221063",
-     "dur": 0,
+     "dur": 30,
      "at": "2026-12-31T17:48:08.000Z"
     },
     {
@@ -513,7 +523,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725525632783863047",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-31T17:46:03.000Z"
     },
     {
@@ -523,7 +533,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725525124350315794",
-     "dur": 0,
+     "dur": 39,
      "at": "2026-12-31T17:44:12.000Z"
     },
     {
@@ -533,7 +543,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725524353902824722",
-     "dur": 0,
+     "dur": 29,
      "at": "2026-12-31T17:41:05.000Z"
     },
     {
@@ -543,18 +553,8 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=BIJLDZbCGO8",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-31T16:30:29.000Z"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "You could be the richest person on earth. Alvaro Gellings @alvarogellings",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.youtube.com/watch?v=hLh0zjYAyAA",
-     "dur": 0,
-     "at": "2026-12-31T16:26:22.000Z"
     }
    ]
   },
@@ -595,7 +595,7 @@
      "s": "pending",
      "v": 139,
      "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/",
-     "dur": 0,
+     "dur": 12,
      "at": "2026-12-31T19:49:09.000Z"
     },
     {
@@ -605,7 +605,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/",
-     "dur": 0,
+     "dur": 11,
      "at": "2026-12-31T12:42:27.000Z"
     },
     {
@@ -615,7 +615,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T16:08:50.000Z"
     },
     {
@@ -625,7 +625,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044",
-     "dur": 0,
+     "dur": 12,
      "at": "2026-12-31T16:05:47.000Z"
     }
    ]
@@ -638,12 +638,12 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 43,
-    "pending": 4,
+    "total": 44,
+    "pending": 5,
     "approved": 3,
     "rejected": 36
    },
-   "views": 693,
+   "views": 704,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -659,16 +659,16 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.69,
+   "earnings": 0.7,
    "clips": [
     {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
      "t": "made for mobile and free to play follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
-     "v": 143,
+     "v": 144,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220708539796754",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T22:13:36.000Z"
     },
     {
@@ -678,7 +678,7 @@
      "s": "rejected",
      "v": 123,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725265625978785025",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T01:00:48.000Z"
     },
     {
@@ -688,7 +688,7 @@
      "s": "rejected",
      "v": 122,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220202513698054",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T22:12:51.000Z"
     },
     {
@@ -698,7 +698,7 @@
      "s": "rejected",
      "v": 94,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725266158563233025",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T01:02:04.000Z"
     },
     {
@@ -708,7 +708,7 @@
      "s": "rejected",
      "v": 74,
      "u": "https://www.youtube.com/watch?v=Le6-3Uz7_os",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-30T19:57:11.000Z"
     },
     {
@@ -718,8 +718,18 @@
      "s": "rejected",
      "v": 72,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220467291753736",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T22:13:14.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "mines are broken if you stack them where nobody looks #ad #MISFITZ @antihero_studios follow @TheRyanTheCat",
+     "s": "pending",
+     "v": 18,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585627902790933",
+     "dur": 26,
+     "at": "2026-12-31T22:03:44.000Z"
     },
     {
      "p": "تيك توك",
@@ -728,18 +738,8 @@
      "s": "rejected",
      "v": 14,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725402146216185095",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-31T09:49:01.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "mines are broken if you stack them where nobody looks #ad #MISFITZ @antihero_studios follow @TheRyanTheCat",
-     "s": "pending",
-     "v": 8,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585627902790933",
-     "dur": 0,
-     "at": "2026-12-31T22:03:44.000Z"
     },
     {
      "p": "تيك توك",
@@ -748,7 +748,7 @@
      "s": "rejected",
      "v": 8,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399526764268818",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T09:40:24.000Z"
     },
     {
@@ -758,7 +758,7 @@
      "s": "rejected",
      "v": 8,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399051771874580",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T09:39:59.000Z"
     },
     {
@@ -768,7 +768,7 @@
      "s": "approved",
      "v": 6,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725584976363769108",
-     "dur": 0,
+     "dur": 26,
      "at": "2026-12-31T21:37:03.000Z"
     },
     {
@@ -778,7 +778,7 @@
      "s": "rejected",
      "v": 4,
      "u": "https://www.youtube.com/watch?v=itOKer-9DpI",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-30T19:59:19.000Z"
     },
     {
@@ -788,7 +788,7 @@
      "s": "approved",
      "v": 3,
      "u": "https://www.youtube.com/watch?v=dZrMz7YyUAc",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-30T20:03:23.000Z"
     },
     {
@@ -798,7 +798,7 @@
      "s": "rejected",
      "v": 3,
      "u": "https://www.youtube.com/watch?v=sNd-WE4Jm9U",
-     "dur": 0,
+     "dur": 12,
      "at": "2026-12-30T19:19:13.000Z"
     },
     {
@@ -808,7 +808,7 @@
      "s": "rejected",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=vHMv9-rkb5k",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T20:08:53.000Z"
     },
     {
@@ -818,7 +818,7 @@
      "s": "rejected",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725179398650957057",
-     "dur": 0,
+     "dur": 10,
      "at": "2026-12-30T19:23:34.000Z"
     },
     {
@@ -828,7 +828,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037",
-     "dur": 0,
+     "dur": 21,
      "at": "2026-12-31T22:05:04.000Z"
     },
     {
@@ -838,7 +838,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725586191503920390",
-     "dur": 0,
+     "dur": 23,
      "at": "2026-12-31T22:03:44.000Z"
     },
     {
@@ -848,7 +848,7 @@
      "s": "rejected",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=QkVHQjqHTBc",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-31T11:08:39.000Z"
     },
     {
@@ -858,7 +858,7 @@
      "s": "rejected",
      "v": 1,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401997314198792",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:48:40.000Z"
     },
     {
@@ -868,7 +868,7 @@
      "s": "rejected",
      "v": 1,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725263668614614324",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-31T00:50:27.000Z"
     },
     {
@@ -878,7 +878,7 @@
      "s": "rejected",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=gOi9iSYJGBc",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-30T20:25:34.000Z"
     },
     {
@@ -888,8 +888,18 @@
      "s": "rejected",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=A6BsOoIQiBw",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T20:05:32.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "mines are broken if they are stacked where nobody looks #ad #MISFITZ",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=OEAyGUy17pE",
+     "dur": 26,
+     "at": "2026-12-31T23:08:14.000Z"
     },
     {
      "p": "يوتيوب",
@@ -898,7 +908,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=BRTzfFsNkEY",
-     "dur": 0,
+     "dur": 26,
      "at": "2026-12-31T22:38:32.000Z"
     },
     {
@@ -908,7 +918,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725402310549032200",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:49:24.000Z"
     },
     {
@@ -918,7 +928,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401836940823816",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T09:48:14.000Z"
     },
     {
@@ -928,7 +938,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401698952350983",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:47:51.000Z"
     },
     {
@@ -938,7 +948,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725401529921948935",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:47:29.000Z"
     },
     {
@@ -948,7 +958,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725400366266846472",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T09:42:16.000Z"
     },
     {
@@ -958,7 +968,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725400196514860306",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:41:50.000Z"
     },
     {
@@ -968,7 +978,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399976339066119",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:41:19.000Z"
     },
     {
@@ -978,7 +988,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725399776841223431",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:40:53.000Z"
     },
     {
@@ -988,7 +998,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388996804611335",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T09:00:08.000Z"
     },
     {
@@ -998,7 +1008,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725389320135150849",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-31T08:58:02.000Z"
     },
     {
@@ -1008,7 +1018,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725387265584680213",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-31T08:50:12.000Z"
     },
     {
@@ -1018,7 +1028,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725263308391042310",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T00:49:32.000Z"
     },
     {
@@ -1028,7 +1038,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725217035411754258",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T21:48:47.000Z"
     },
     {
@@ -1038,7 +1048,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216715268836616",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T21:47:06.000Z"
     },
     {
@@ -1048,7 +1058,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216380366097682",
-     "dur": 0,
+     "dur": 19,
      "at": "2026-12-30T21:45:44.000Z"
     },
     {
@@ -1058,7 +1068,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725216074874014994",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-30T21:44:34.000Z"
     },
     {
@@ -1068,7 +1078,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725215570140056850",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T21:42:43.000Z"
     },
     {
@@ -1078,7 +1088,7 @@
      "s": "rejected",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725215248227077394",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T21:41:21.000Z"
     },
     {
@@ -1088,7 +1098,7 @@
      "s": "approved",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725214877131754770",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:39:55.000Z"
     }
    ]
@@ -1106,7 +1116,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 162,
+   "views": 169,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1123,16 +1133,16 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.24,
+   "earnings": 0.25,
    "clips": [
     {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
      "t": "oh come on that was my run in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "pending",
-     "v": 101,
+     "v": 102,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388608194055431",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T08:54:47.000Z"
     },
     {
@@ -1140,10 +1150,20 @@
      "a": "@ahmedhamza3123",
      "t": "Ad: I'm paid by GROWEFX to share this clip. The real lesson is not the result. #GROWEFX",
      "s": "pending",
-     "v": 14,
+     "v": 15,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725448839926254856",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-31T13:12:18.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
+     "s": "pending",
+     "v": 6,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548329400126741",
+     "dur": 17,
+     "at": "2026-12-31T19:14:29.000Z"
     },
     {
      "p": "إنستجرام",
@@ -1152,7 +1172,7 @@
      "s": "pending",
      "v": 6,
      "u": "https://www.instagram.com/reel/DhnPL03g3WY/",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:38:31.000Z"
     },
     {
@@ -1162,7 +1182,7 @@
      "s": "pending",
      "v": 6,
      "u": "https://www.youtube.com/watch?v=6GV0yz-FnyI",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T11:16:30.000Z"
     },
     {
@@ -1172,18 +1192,8 @@
      "s": "pending",
      "v": 6,
      "u": "https://www.youtube.com/watch?v=RYWSMccUFkw",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:58:06.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
-     "s": "pending",
-     "v": 4,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548329400126741",
-     "dur": 0,
-     "at": "2026-12-31T19:14:29.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1192,8 +1202,28 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=AqN9d-lwXWU",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:46:52.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "Ad: I'm paid by GROWEFX to share this clip. The hard part is not the work. #GROWEFX",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421989053189383",
+     "dur": 16,
+     "at": "2026-12-31T11:05:02.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421540765879559",
+     "dur": 17,
+     "at": "2026-12-31T11:04:07.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1202,7 +1232,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=caaYKkRmdH4",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T09:43:29.000Z"
     },
     {
@@ -1212,7 +1242,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=JtCa0FHfnoc",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:59:02.000Z"
     },
     {
@@ -1222,7 +1252,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=2K1lo2bqLr8",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T20:40:32.000Z"
     },
     {
@@ -1232,7 +1262,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=GsF3yPYLyY8",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:44:37.000Z"
     },
     {
@@ -1242,7 +1272,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=VLVigHp7PvQ",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T12:42:31.000Z"
     },
     {
@@ -1252,7 +1282,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=bbZ6grDThlk",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T12:39:27.000Z"
     },
     {
@@ -1262,7 +1292,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=-tIkcYOUyAQ",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:37:17.000Z"
     },
     {
@@ -1272,7 +1302,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=YoTtu1Ip6vM",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:35:08.000Z"
     },
     {
@@ -1282,7 +1312,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=qxo2752r_vE",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T12:32:59.000Z"
     },
     {
@@ -1292,7 +1322,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=1zQs_WiDi2g",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T12:30:51.000Z"
     },
     {
@@ -1302,7 +1332,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=C0TPCovbPdo",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:28:38.000Z"
     },
     {
@@ -1312,7 +1342,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=LhI5wAmcr7A",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:26:29.000Z"
     },
     {
@@ -1322,7 +1352,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=-esZP3tWzHI",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:24:18.000Z"
     },
     {
@@ -1332,18 +1362,8 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=d-cDsMzE_Fc",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T12:22:07.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "Ad: I'm paid by GROWEFX to share this clip. The hard part is not the work. #GROWEFX",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421989053189383",
-     "dur": 0,
-     "at": "2026-12-31T11:05:02.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1352,7 +1372,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=j3JtwskNF1Q",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-30T22:20:10.000Z"
     },
     {
@@ -1362,7 +1382,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=NHtDqu8Gglc",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-30T22:19:33.000Z"
     },
     {
@@ -1372,7 +1392,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=IDpvJ-GVxi8",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-30T22:19:05.000Z"
     },
     {
@@ -1382,7 +1402,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=NyDzTH9Fh3o",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-30T22:18:41.000Z"
     },
     {
@@ -1392,7 +1412,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=VbPvF8Vtg-E",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T20:40:07.000Z"
     },
     {
@@ -1402,7 +1422,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725550322604674305",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T19:22:13.000Z"
     },
     {
@@ -1412,7 +1432,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725546319133068565",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T19:07:21.000Z"
     },
     {
@@ -1422,18 +1442,8 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421784379428104",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T11:04:35.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421540765879559",
-     "dur": 0,
-     "at": "2026-12-31T11:04:07.000Z"
     },
     {
      "p": "تيك توك",
@@ -1442,7 +1452,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420411063700743",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T10:59:30.000Z"
     },
     {
@@ -1452,7 +1462,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725389158839078151",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T08:58:19.000Z"
     },
     {
@@ -1462,7 +1472,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725388448604966164",
-     "dur": 0,
+     "dur": 18,
      "at": "2026-12-31T08:54:47.000Z"
     },
     {
@@ -1472,7 +1482,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725220518726520072",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T22:01:46.000Z"
     },
     {
@@ -1482,7 +1492,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725219400567000341",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:57:31.000Z"
     },
     {
@@ -1492,7 +1502,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725218830909328661",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:55:12.000Z"
     },
     {
@@ -1502,7 +1512,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725218428688026900",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:53:40.000Z"
     },
     {
@@ -1512,7 +1522,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725212481303481606",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T21:31:39.000Z"
     },
     {
@@ -1522,7 +1532,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725199108931063041",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T20:40:37.000Z"
     }
    ]
@@ -1579,7 +1589,7 @@
      "s": "pending",
      "v": 104,
      "u": "https://www.instagram.com/reel/DhngP0ogXaF/",
-     "dur": 0,
+     "dur": 10,
      "at": "2026-12-31T15:08:16.000Z"
     },
     {
@@ -1589,7 +1599,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=XPXA6nxova0",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-31T15:51:14.000Z"
     },
     {
@@ -1599,7 +1609,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=fA65x741rVk",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-31T15:47:52.000Z"
     },
     {
@@ -1609,7 +1619,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=WXgGcfpGo94",
-     "dur": 0,
+     "dur": 11,
      "at": "2026-12-31T15:41:35.000Z"
     },
     {
@@ -1619,7 +1629,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=Idh0MLKTENA",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T15:41:04.000Z"
     },
     {
@@ -1629,7 +1639,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=YPWtZUQ1Ri4",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T15:39:23.000Z"
     },
     {
@@ -1639,7 +1649,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=KHkAYMGE374",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-31T15:38:45.000Z"
     },
     {
@@ -1649,7 +1659,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=RdbNctZpBu0",
-     "dur": 0,
+     "dur": 11,
      "at": "2026-12-31T15:30:05.000Z"
     },
     {
@@ -1659,7 +1669,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=c2gz3lYS8_E",
-     "dur": 0,
+     "dur": 23,
      "at": "2026-12-31T15:03:13.000Z"
     },
     {
@@ -1669,7 +1679,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=ZeGW4XRTTC0",
-     "dur": 0,
+     "dur": 11,
      "at": "2026-12-31T14:39:33.000Z"
     },
     {
@@ -1679,7 +1689,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=MqDZQvXU0W0",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T14:32:40.000Z"
     },
     {
@@ -1689,7 +1699,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=LYAcp09cr6k",
-     "dur": 0,
+     "dur": 15,
      "at": "2026-12-31T14:27:57.000Z"
     },
     {
@@ -1699,7 +1709,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=vZjwjaG5VMM",
-     "dur": 0,
+     "dur": 32,
      "at": "2026-12-31T14:19:06.000Z"
     },
     {
@@ -1709,7 +1719,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=CanqIxyMw9w",
-     "dur": 0,
+     "dur": 28,
      "at": "2026-12-31T14:15:54.000Z"
     }
    ]
@@ -1751,7 +1761,7 @@
      "s": "pending",
      "v": 23,
      "u": "https://www.youtube.com/watch?v=qM0jNPfpyMs",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-30T21:59:29.000Z"
     },
     {
@@ -1761,7 +1771,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=QfvdmpfmL1g",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-30T20:42:38.000Z"
     },
     {
@@ -1771,7 +1781,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=8A0Bc50irp0",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-31T11:26:23.000Z"
     },
     {
@@ -1781,7 +1791,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=DEK0W0Ly3_U",
-     "dur": 0,
+     "dur": 26,
      "at": "2026-12-31T11:22:50.000Z"
     }
    ]
@@ -1824,7 +1834,7 @@
      "s": "pending",
      "v": 3,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725177683071520001",
-     "dur": 0,
+     "dur": 21,
      "at": "2026-12-30T19:31:27.000Z"
     },
     {
@@ -1834,7 +1844,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=G8w6gd7h5O0",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-30T19:30:20.000Z"
     }
    ]
@@ -1878,7 +1888,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725197675271965953",
-     "dur": 0,
+     "dur": 21,
      "at": "2026-12-30T20:33:13.000Z"
     },
     {
@@ -1888,7 +1898,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725197306609405204",
-     "dur": 0,
+     "dur": 19,
      "at": "2026-12-30T20:31:46.000Z"
     },
     {
@@ -1898,7 +1908,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=YmgvV_Pte08",
-     "dur": 0,
+     "dur": 17,
      "at": "2026-12-31T11:13:00.000Z"
     },
     {
@@ -1908,7 +1918,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=6N_NpQ_93-w",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T22:33:26.000Z"
     },
     {
@@ -1918,7 +1928,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=c7XmyC4iBnA",
-     "dur": 0,
+     "dur": 21,
      "at": "2026-12-30T22:32:59.000Z"
     },
     {
@@ -1928,7 +1938,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=NxQeJcPpAGM",
-     "dur": 0,
+     "dur": 19,
      "at": "2026-12-30T22:32:11.000Z"
     },
     {
@@ -1938,7 +1948,7 @@
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=RPx2b6NlAI8",
-     "dur": 0,
+     "dur": 19,
      "at": "2026-12-30T20:28:17.000Z"
     },
     {
@@ -1958,7 +1968,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=cfJ33lzhueM",
-     "dur": 0,
+     "dur": 19,
      "at": "2026-12-31T15:42:13.000Z"
     }
    ]
@@ -1976,7 +1986,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 11,
+   "views": 12,
    "rate_label": "$2.00/1K",
    "top_rate": 2.0,
    "rate_groups": [
@@ -1995,23 +2005,23 @@
    "clips": [
     {
      "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "This is agar on arenifi.fun. You are the small one, until you are not. Now you are the threat. Free play, no deposit. ar",
+     "s": "pending",
+     "v": 4,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725548387667397896",
+     "dur": 22,
+     "at": "2026-12-31T19:16:47.000Z"
+    },
+    {
+     "p": "تيك توك",
      "a": "@ahmed.hamza9884",
      "t": "This is slither on arenifi.fun - you start as a tiny snake, cut off bigger snakes and they drop what they ate. Free play",
      "s": "pending",
      "v": 4,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725195396934323464",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-30T20:26:54.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "This is agar on arenifi.fun. You are the small one, until you are not. Now you are the threat. Free play, no deposit. ar",
-     "s": "pending",
-     "v": 3,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725548387667397896",
-     "dur": 0,
-     "at": "2026-12-31T19:16:47.000Z"
     },
     {
      "p": "تيك توك",
@@ -2020,7 +2030,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725196063216373010",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-30T20:27:45.000Z"
     },
     {
@@ -2030,7 +2040,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725193999950155016",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-30T20:19:31.000Z"
     },
     {
@@ -2040,7 +2050,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548884218400021",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T19:17:26.000Z"
     },
     {
@@ -2050,7 +2060,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725531738872581394",
-     "dur": 0,
+     "dur": 22,
      "at": "2026-12-31T18:09:30.000Z"
     },
     {
@@ -2060,7 +2070,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725528643920792839",
-     "dur": 0,
+     "dur": 20,
      "at": "2026-12-31T17:58:04.000Z"
     }
    ]
@@ -2103,7 +2113,7 @@
      "s": "pending",
      "v": 6,
      "u": "https://www.youtube.com/watch?v=DbYuVXeY5o4",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-30T20:51:12.000Z"
     },
     {
@@ -2113,7 +2123,7 @@
      "s": "pending",
      "v": 4,
      "u": "https://www.youtube.com/watch?v=xJXTANfX0rM",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-30T20:39:42.000Z"
     },
     {
@@ -2123,7 +2133,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.youtube.com/watch?v=W9b_B_vFPzQ",
-     "dur": 0,
+     "dur": 14,
      "at": "2026-12-30T20:39:05.000Z"
     }
    ]
@@ -2164,7 +2174,7 @@
      "s": "pending",
      "v": 3,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725179202751728902",
-     "dur": 0,
+     "dur": 21,
      "at": "2026-12-30T19:22:13.000Z"
     },
     {
@@ -2174,7 +2184,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725180195539258625",
-     "dur": 0,
+     "dur": 31,
      "at": "2026-12-30T19:26:16.000Z"
     }
    ]
@@ -2217,7 +2227,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=YZmlYvi9rPw",
-     "dur": 0,
+     "dur": 25,
      "at": "2026-12-31T17:47:26.000Z"
     },
     {
@@ -2227,7 +2237,7 @@
      "s": "pending",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=i0TBgpc-Q6E",
-     "dur": 0,
+     "dur": 24,
      "at": "2026-12-31T17:46:29.000Z"
     }
    ]
@@ -2501,7 +2511,7 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725183832734846214",
-     "dur": 0,
+     "dur": 16,
      "at": "2026-12-30T19:41:35.000Z"
     },
     {
@@ -2511,31 +2521,31 @@
      "s": "pending",
      "v": 2,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725181411921022209",
-     "dur": 0,
+     "dur": 13,
      "at": "2026-12-30T19:36:17.000Z"
     }
    ]
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 12:49 ص",
+  "stamp": "1 يناير 2027، 1:17 ص",
   "items": [
    {
     "who": "خط يوتيوب",
     "stage": "بيرفع المقاطع على يوتيوب ويقدّمها على الحملة",
-    "when": "8 دقايق",
-    "at": "2026-12-31T22:40:58Z"
+    "when": "3 دقايق",
+    "at": "2026-12-31T23:13:32Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "9 دقايق",
-    "at": "2026-12-31T22:39:52Z"
+    "when": "4 دقايق",
+    "at": "2026-12-31T23:12:43Z"
    },
    {
     "who": "محرك التقطيع",
     "stage": "بيقطّع المقاطع من جديد بجودة أعلى",
-    "when": "14 دقايق",
+    "when": "42 دقايق",
     "at": "2026-12-31T22:35:03Z"
    }
   ],

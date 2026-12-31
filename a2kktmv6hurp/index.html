@@ -133,6 +133,26 @@
   .fact.rate.hot{color:#fca5a5;border-color:rgba(248,113,113,.35)}
   .fact.cap{color:#b6c2d6}
 
+  .clips{margin-top:10px;border-top:1px solid #17202c;padding-top:8px}
+  .clips summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:13px;font-weight:700;color:#b9c7db;padding:3px 0}
+  .clips summary::-webkit-details-marker{display:none}
+  .clips summary::after{content:"▾";margin-inline-start:auto;font-size:13px;color:var(--muted)}
+  .clips[open] summary::after{content:"▴"}
+  .ccount{background:#0e141d;border:1px solid #1b2534;border-radius:999px;padding:1px 8px;font-size:11px;color:#c3cfe0;font-weight:600}
+  .cliplist{list-style:none;margin:6px 0 0;padding:0}
+  .cliplist li{border-top:1px solid #141c27}
+  .cliplist li:first-child{border-top:0}
+  .cliplist a,.cstatic{display:block;padding:8px 0;color:inherit;text-decoration:none}
+  .crow{display:flex;align-items:baseline;gap:8px}
+  .ctitle{flex:1;font-size:13px;line-height:1.45;color:#dbe5f2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .cviews{flex:0 0 auto;font-size:13px;font-weight:750;color:#93c5fd}
+  .cmeta{display:flex;align-items:center;gap:8px;margin-top:3px;font-size:11px;color:var(--muted)}
+  .cplat{white-space:nowrap}
+  .cstat{font-size:10.5px;padding:1px 7px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+  .cstat.p{color:#fcd34d;border-color:rgba(251,191,36,.3)}
+  .cstat.a{color:#6ee7b7;border-color:rgba(52,211,153,.3)}
+  .cstat.r{color:#fca5a5;border-color:rgba(248,113,113,.3)}
+
   .opptop{display:flex;align-items:center;gap:10px;margin-top:11px}
   .oppbig{font-size:31px;font-weight:800;color:var(--opp);line-height:1;letter-spacing:-.5px}
   .opptxt{font-size:12.5px;color:#b9a8f0;line-height:1.4;margin-top:6px}
@@ -226,6 +246,25 @@
   }
   function num(v){ return '<span class="num">' + v + '</span>'; }
 
+  var STATUS_AR = {pending: 'قيد المراجعة', approved: 'مقبولة', rejected: 'مرفوضة'};
+  var STATUS_CLS = {pending: 'p', approved: 'a', rejected: 'r'};
+
+  function clipRow(cl){
+    var inner = '<div class="crow"><span class="ctitle" dir="auto">' + esc(cl.t || 'بدون عنوان') + '</span>';
+    inner += '<span class="cviews num">' + n(cl.v) + '</span></div>';
+    inner += '<div class="cmeta"><span class="cplat">' + esc(cl.p || '') + (cl.a ? ' · ' + esc(cl.a) : '') + '</span>';
+    inner += '<span class="cstat ' + (STATUS_CLS[cl.s] || 'p') + '">' + esc(STATUS_AR[cl.s] || cl.s) + '</span></div>';
+    if (cl.u) return '<li><a href="' + esc(cl.u) + '" target="_blank" rel="noopener noreferrer">' + inner + '</a></li>';
+    return '<li><div class="cstatic">' + inner + '</div></li>';
+  }
+
+  function clipList(c){
+    if (!c.clips || !c.clips.length) return '';
+    var h = '<details class="clips"><summary><span>كل المقاطع</span><span class="ccount">' + c.clips.length + '</span></summary><ul class="cliplist">';
+    for (var i = 0; i < c.clips.length; i++) h += clipRow(c.clips[i]);
+    return h + '</ul></details>';
+  }
+
   function card(c){
     var zeroSubs = c.subs.total === 0;
     var cls = 'card' + (c.status === 'paused' ? ' paused' : '') + (zeroSubs && c.status !== 'paused' ? ' opp' : '');
@@ -241,6 +280,7 @@
       h += '<div class="facts"><span class="fact cap">' + esc(c.cap_label) + '</span>';
       h += '<span class="fact">' + num(n(c.views)) + ' مشاهدة</span></div>';
       if (c.rate_groups && c.rate_groups.length > 1) h += plat(c.rate_groups);
+      h += clipList(c);
       h += '</article>';
       return h;
     }
@@ -261,6 +301,7 @@
     h += '<span class="fact cap">' + esc(c.cap_label) + '</span>';
     h += '</div>';
     if (c.rate_groups && c.rate_groups.length > 1) h += plat(c.rate_groups);
+    h += clipList(c);
     h += '</article>';
     return h;
   }

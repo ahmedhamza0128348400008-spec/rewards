@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T07:21:30+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 7:21 ص",
+ "refreshed_at": "2027-01-01T07:51:57+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 7:51 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 138,
   "approved": 13,
   "rejected": 36,
-  "views": 3749,
-  "earnings": 6.96
+  "views": 3758,
+  "earnings": 7.0
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 931,
+   "views": 933,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -112,6 +112,16 @@
      "u": "https://www.youtube.com/watch?v=uGSIbttxrgM",
      "dur": 24,
      "at": "2026-12-30T19:20:01.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Most people date the same person with a different name. @AugustMoor",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
+     "dur": 13,
+     "at": "2026-12-31T17:23:26.000Z"
     },
     {
      "p": "يوتيوب",
@@ -222,16 +232,6 @@
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725520503275851060",
      "dur": 10,
      "at": "2026-12-31T17:26:12.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Most people date the same person with a different name. @AugustMoor",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
-     "dur": 13,
-     "at": "2026-12-31T17:23:26.000Z"
     },
     {
      "p": "تيك توك",
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 240,
+   "views": 247,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.2,
+   "earnings": 1.23,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,7 +603,7 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 73,
+     "v": 80,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
@@ -2588,12 +2588,12 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 7:21 ص",
+  "stamp": "1 يناير 2027، 7:51 ص",
   "items": [
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "53 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T04:27:44Z"
    },
    {
@@ -2605,7 +2605,7 @@
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T03:21:45Z"
    },
    {
@@ -2617,7 +2617,7 @@
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T02:47:23Z"
    }
   ],

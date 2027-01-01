@@ -1,11 +1,11 @@
 {
- "refreshed_at": "2027-01-01T16:58:31+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 4:58 م",
+ "refreshed_at": "2027-01-01T17:28:44+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 5:28 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 191,
-  "pending": 142,
+  "submissions": 193,
+  "pending": 144,
   "approved": 13,
   "rejected": 36,
   "views": 3842,
@@ -566,8 +566,8 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 6,
-    "pending": 6,
+    "total": 8,
+    "pending": 8,
     "approved": 0,
     "rejected": 0
    },
@@ -627,6 +627,26 @@
      "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/",
      "dur": 11,
      "at": "2026-12-31T12:42:27.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725854534139972871",
+     "dur": 18,
+     "at": "2027-01-01T15:04:07.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "\"If you're trying to give me a panic attack, you're doing an excellent job.\" Cloud Girl, in theaters January 8 #CloudGir",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhqE2C-BS8g/",
+     "dur": 11,
+     "at": "2027-01-01T15:03:03.000Z"
     },
     {
      "p": "تيك توك",
@@ -2628,37 +2648,37 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 4:58 م",
+  "stamp": "1 يناير 2027، 5:28 م",
   "items": [
-   {
-    "who": "محرك التقطيع",
-    "stage": "بيقطّع المقاطع من جديد بجودة أعلى",
-    "when": "دلوقتي",
-    "at": "2027-01-01T14:58:29Z"
-   },
-   {
-    "who": "YOOBOX",
-    "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "دلوقتي",
-    "at": "2027-01-01T14:58:29Z"
-   },
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
     "when": "دلوقتي",
-    "at": "2027-01-01T14:58:23Z"
+    "at": "2027-01-01T15:28:36Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
     "when": "دلوقتي",
-    "at": "2027-01-01T14:58:19Z"
+    "at": "2027-01-01T15:28:29Z"
+   },
+   {
+    "who": "إيميلات الحملات",
+    "stage": "بيراقب الإيميل على أي جديد من الحملات",
+    "when": "18 دقايق",
+    "at": "2027-01-01T15:09:59Z"
+   },
+   {
+    "who": "تذكير الصلاة",
+    "stage": "بيتابع تذكير الصلاة",
+    "when": "20 دقايق",
+    "at": "2027-01-01T15:07:57Z"
    },
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "دلوقتي",
-    "at": "2027-01-01T14:57:43Z"
+    "when": "25 دقايق",
+    "at": "2027-01-01T15:03:23Z"
    }
   ],
   "blocked": []

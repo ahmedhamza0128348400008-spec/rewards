@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T09:53:23+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 9:53 ص",
+ "refreshed_at": "2027-01-01T10:23:38+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 10:23 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3780,
-  "earnings": 7.03
+  "views": 3783,
+  "earnings": 7.05
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 934,
+   "views": 935,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 2.33,
+   "earnings": 2.34,
    "clips": [
     {
      "p": "يوتيوب",
@@ -118,7 +118,7 @@
      "a": "@ahmed.hamza9884",
      "t": "Most people date the same person with a different name. @AugustMoor",
      "s": "pending",
-     "v": 2,
+     "v": 3,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
      "dur": 13,
      "at": "2026-12-31T17:23:26.000Z"
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 250,
+   "views": 252,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.25,
+   "earnings": 1.26,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,7 +603,7 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 82,
+     "v": 84,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
@@ -2608,25 +2608,25 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 9:53 ص",
+  "stamp": "1 يناير 2027، 10:23 ص",
   "items": [
+   {
+    "who": "كل الحملات",
+    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
+    "when": "6 دقايق",
+    "at": "2027-01-01T08:17:35Z"
+   },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "11 دقايق",
+    "when": "42 دقايق",
     "at": "2027-01-01T07:41:36Z"
    },
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "32 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T07:21:14Z"
-   },
-   {
-    "who": "كل الحملات",
-    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "52 دقايق",
-    "at": "2027-01-01T07:00:49Z"
    },
    {
     "who": "رفع إنستجرام",

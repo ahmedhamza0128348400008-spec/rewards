@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T05:53:02+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 5:53 ص",
+ "refreshed_at": "2027-01-01T06:21:35+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 6:21 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 138,
   "approved": 13,
   "rejected": 36,
-  "views": 3546,
-  "earnings": 6.62
+  "views": 3708,
+  "earnings": 6.86
  },
  "campaigns": [
   {
@@ -368,7 +368,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1187,
+   "views": 1347,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -384,14 +384,14 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 1.78,
+   "earnings": 2.02,
    "clips": [
     {
      "p": "يوتيوب",
      "a": "Dictarico",
      "t": "Nobody knows what you're going through. Keep working.",
      "s": "pending",
-     "v": 1145,
+     "v": 1305,
      "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w",
      "dur": 25,
      "at": "2026-12-30T18:11:45.000Z"
@@ -1610,7 +1610,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 123,
+   "views": 125,
    "rate_label": "$0.70–$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1651,6 +1651,16 @@
      "u": "https://www.instagram.com/reel/DhngP0ogXaF/",
      "dur": 10,
      "at": "2026-12-31T15:08:16.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "Mad honey comes from bees that feed on the nectar of one particular rhododendron #madhoney",
+     "s": "pending",
+     "v": 2,
+     "u": "https://www.youtube.com/watch?v=ZeGW4XRTTC0",
+     "dur": 11,
+     "at": "2026-12-31T14:39:33.000Z"
     },
     {
      "p": "يوتيوب",
@@ -1741,16 +1751,6 @@
      "u": "https://www.youtube.com/watch?v=c2gz3lYS8_E",
      "dur": 23,
      "at": "2026-12-31T15:03:13.000Z"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "Mad honey comes from bees that feed on the nectar of one particular rhododendron #madhoney",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.youtube.com/watch?v=ZeGW4XRTTC0",
-     "dur": 11,
-     "at": "2026-12-31T14:39:33.000Z"
     },
     {
      "p": "يوتيوب",
@@ -2588,24 +2588,24 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 5:53 ص",
+  "stamp": "1 يناير 2027، 6:21 ص",
   "items": [
    {
     "who": "الديجست",
     "stage": "بيجهّز ديجست النهارده",
-    "when": "دلوقتي",
-    "at": "2027-01-01T03:52:53Z"
+    "when": "25 دقايق",
+    "at": "2027-01-01T03:56:20Z"
    },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "31 دقايق",
+    "when": "59 دقايق",
     "at": "2027-01-01T03:21:45Z"
    },
    {
     "who": "خط يوتيوب",
     "stage": "بيرفع المقاطع على يوتيوب ويقدّمها على الحملة",
-    "when": "58 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T02:54:31Z"
    },
    {
@@ -2617,7 +2617,7 @@
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T00:58:11Z"
    }
   ],

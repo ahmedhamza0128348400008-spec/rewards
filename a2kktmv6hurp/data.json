@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T07:51:57+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 7:51 ص",
+ "refreshed_at": "2027-01-01T08:22:42+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 8:22 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 138,
   "approved": 13,
   "rejected": 36,
-  "views": 3758,
-  "earnings": 7.0
+  "views": 3769,
+  "earnings": 7.01
  },
  "campaigns": [
   {
@@ -1610,7 +1610,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 151,
+   "views": 162,
    "rate_label": "$0.70–$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1640,14 +1640,14 @@
    ],
    "cap_label": "حد $500 لكل مقطع",
    "cap": 500.0,
-   "earnings": 0.15,
+   "earnings": 0.16,
    "clips": [
     {
      "p": "إنستجرام",
      "a": "",
      "t": "In the mystical heart of Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
-     "v": 148,
+     "v": 159,
      "u": "https://www.instagram.com/reel/DhngP0ogXaF/",
      "dur": 10,
      "at": "2026-12-31T15:08:16.000Z"
@@ -2588,7 +2588,7 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 7:51 ص",
+  "stamp": "1 يناير 2027، 8:22 ص",
   "items": [
    {
     "who": "YOOBOX",
@@ -2599,19 +2599,19 @@
    {
     "who": "الديجست",
     "stage": "بيجهّز ديجست النهارده",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T03:56:20Z"
    },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T03:21:45Z"
    },
    {
     "who": "خط يوتيوب",
     "stage": "بيرفع المقاطع على يوتيوب ويقدّمها على الحملة",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T02:54:31Z"
    },
    {

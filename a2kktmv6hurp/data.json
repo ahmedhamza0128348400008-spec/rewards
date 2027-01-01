@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T10:23:38+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 10:23 ص",
+ "refreshed_at": "2027-01-01T10:54:02+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 10:54 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,7 +8,7 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3783,
+  "views": 3785,
   "earnings": 7.05
  },
  "campaigns": [
@@ -368,7 +368,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1347,
+   "views": 1348,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -391,7 +391,7 @@
      "a": "Dictarico",
      "t": "Nobody knows what you're going through. Keep working.",
      "s": "pending",
-     "v": 1305,
+     "v": 1306,
      "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w",
      "dur": 25,
      "at": "2026-12-30T18:11:45.000Z"
@@ -1620,7 +1620,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 162,
+   "views": 163,
    "rate_label": "$0.70–$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1657,7 +1657,7 @@
      "a": "",
      "t": "In the mystical heart of Nepal - mad honey #madhoney #honeyhunters #nepal",
      "s": "pending",
-     "v": 159,
+     "v": 160,
      "u": "https://www.instagram.com/reel/DhngP0ogXaF/",
      "dur": 10,
      "at": "2026-12-31T15:08:16.000Z"
@@ -2608,18 +2608,30 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 10:23 ص",
+  "stamp": "1 يناير 2027، 10:54 ص",
   "items": [
+   {
+    "who": "التعليقات",
+    "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
+    "when": "دلوقتي",
+    "at": "2027-01-01T08:53:54Z"
+   },
+   {
+    "who": "YOOBOX",
+    "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
+    "when": "دلوقتي",
+    "at": "2027-01-01T08:52:26Z"
+   },
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "6 دقايق",
+    "when": "36 دقايق",
     "at": "2027-01-01T08:17:35Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "42 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T07:41:36Z"
    },
    {
@@ -2627,18 +2639,6 @@
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
     "when": "ساعة",
     "at": "2027-01-01T07:21:14Z"
-   },
-   {
-    "who": "رفع إنستجرام",
-    "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "ساعة",
-    "at": "2027-01-01T06:38:47Z"
-   },
-   {
-    "who": "YOOBOX",
-    "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "3 ساعات",
-    "at": "2027-01-01T04:27:44Z"
    }
   ],
   "blocked": []

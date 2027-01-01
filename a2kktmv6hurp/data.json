@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T15:27:19+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 3:27 م",
+ "refreshed_at": "2027-01-01T15:59:13+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 3:59 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,7 +8,7 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3816,
+  "views": 3819,
   "earnings": 7.17
  },
  "campaigns": [
@@ -663,7 +663,7 @@
     "approved": 13,
     "rejected": 36
    },
-   "views": 834,
+   "views": 836,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -679,7 +679,7 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.83,
+   "earnings": 0.84,
    "clips": [
     {
      "p": "تيك توك",
@@ -804,6 +804,16 @@
     {
      "p": "يوتيوب",
      "a": "9889not sure",
+     "t": "MISFITZ: you can team up",
+     "s": "rejected",
+     "v": 4,
+     "u": "https://www.youtube.com/watch?v=vHMv9-rkb5k",
+     "dur": 16,
+     "at": "2026-12-30T20:08:53.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "9889not sure",
      "t": "MISFITZ is free to play on iOS and Android",
      "s": "rejected",
      "v": 4,
@@ -850,16 +860,6 @@
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725586191503920390",
      "dur": 23,
      "at": "2026-12-31T22:03:44.000Z"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "9889not sure",
-     "t": "MISFITZ: you can team up",
-     "s": "rejected",
-     "v": 2,
-     "u": "https://www.youtube.com/watch?v=vHMv9-rkb5k",
-     "dur": 16,
-     "at": "2026-12-30T20:08:53.000Z"
     },
     {
      "p": "تيك توك",
@@ -1186,7 +1186,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 184,
+   "views": 185,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1266,6 +1266,16 @@
      "at": "2026-12-30T21:58:06.000Z"
     },
     {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "Ad: I'm paid by GROWEFX to share this clip. The hard part is not the work. #GROWEFX",
+     "s": "pending",
+     "v": 3,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421989053189383",
+     "dur": 16,
+     "at": "2026-12-31T11:05:02.000Z"
+    },
+    {
      "p": "يوتيوب",
      "a": "Dictarico",
      "t": "Ad: I'm paid by GROWEFX to share this clip. Your why has to be bigger than the hard days. #GROWEFX",
@@ -1284,16 +1294,6 @@
      "u": "https://www.youtube.com/watch?v=GsF3yPYLyY8",
      "dur": 18,
      "at": "2026-12-31T12:44:37.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "Ad: I'm paid by GROWEFX to share this clip. The hard part is not the work. #GROWEFX",
-     "s": "pending",
-     "v": 2,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725421989053189383",
-     "dur": 16,
-     "at": "2026-12-31T11:05:02.000Z"
     },
     {
      "p": "تيك توك",
@@ -2608,18 +2608,24 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 3:27 م",
+  "stamp": "1 يناير 2027، 3:59 م",
   "items": [
+   {
+    "who": "التعليقات",
+    "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
+    "when": "دلوقتي",
+    "at": "2027-01-01T13:58:57Z"
+   },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "36 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T12:50:27Z"
    },
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T11:56:47Z"
    },
    {
@@ -2629,15 +2635,9 @@
     "at": "2027-01-01T11:18:28Z"
    },
    {
-    "who": "التعليقات",
-    "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "4 ساعات",
-    "at": "2027-01-01T09:06:36Z"
-   },
-   {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "4 ساعات",
+    "when": "5 ساعات",
     "at": "2027-01-01T08:52:26Z"
    }
   ],

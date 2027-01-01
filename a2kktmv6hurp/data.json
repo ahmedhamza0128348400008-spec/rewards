@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T11:24:23+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 11:24 ص",
+ "refreshed_at": "2027-01-01T11:56:03+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 11:56 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3786,
-  "earnings": 7.05
+  "views": 3794,
+  "earnings": 7.09
  },
  "campaigns": [
   {
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 252,
+   "views": 259,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.26,
+   "earnings": 1.29,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,7 +603,7 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 84,
+     "v": 91,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
@@ -1186,7 +1186,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 182,
+   "views": 183,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1240,7 +1240,7 @@
      "a": "",
      "t": "Ad: I’m paid by GROWEFX to share this clip. Your why has to be bigger than the hard days. #GROWEFX .",
      "s": "pending",
-     "v": 6,
+     "v": 7,
      "u": "https://www.instagram.com/reel/DhnPL03g3WY/",
      "dur": 18,
      "at": "2026-12-31T12:38:31.000Z"
@@ -2608,18 +2608,18 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 11:24 ص",
+  "stamp": "1 يناير 2027، 11:56 ص",
   "items": [
    {
     "who": "التعليقات",
     "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "17 دقايق",
+    "when": "49 دقايق",
     "at": "2027-01-01T09:06:36Z"
    },
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "31 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T08:52:26Z"
    },
    {
@@ -2631,7 +2631,7 @@
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T07:41:36Z"
    },
    {

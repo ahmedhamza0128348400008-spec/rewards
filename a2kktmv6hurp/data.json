@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T13:28:07+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 1:28 م",
+ "refreshed_at": "2027-01-01T13:56:17+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 1:56 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,7 +8,7 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3807,
+  "views": 3808,
   "earnings": 7.14
  },
  "campaigns": [
@@ -1620,7 +1620,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 163,
+   "views": 164,
    "rate_label": "$0.70–$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1675,22 +1675,22 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
+     "t": "The bees that make mad honey feed on one particular rhododendron #madhoney #honeyhunters #nepal",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.youtube.com/watch?v=XPXA6nxova0",
+     "dur": 16,
+     "at": "2026-12-31T15:51:14.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
      "t": "Is mad honey safe - one teaspoon not two #madhoney #honeyhunters #nepal",
      "s": "pending",
      "v": 1,
      "u": "https://www.youtube.com/watch?v=vZjwjaG5VMM",
      "dur": 32,
      "at": "2026-12-31T14:19:06.000Z"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "The bees that make mad honey feed on one particular rhododendron #madhoney #honeyhunters #nepal",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.youtube.com/watch?v=XPXA6nxova0",
-     "dur": 16,
-     "at": "2026-12-31T15:51:14.000Z"
     },
     {
      "p": "يوتيوب",
@@ -2608,12 +2608,12 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 1:28 م",
+  "stamp": "1 يناير 2027، 1:56 م",
   "items": [
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "9 دقايق",
+    "when": "37 دقايق",
     "at": "2027-01-01T11:18:28Z"
    },
    {
@@ -2631,13 +2631,13 @@
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T08:52:26Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "3 ساعات",
+    "when": "4 ساعات",
     "at": "2027-01-01T07:41:36Z"
    }
   ],

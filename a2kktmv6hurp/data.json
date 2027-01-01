@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T12:25:03+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 12:25 م",
+ "refreshed_at": "2027-01-01T12:55:30+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 12:55 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3796,
-  "earnings": 7.09
+  "views": 3805,
+  "earnings": 7.13
  },
  "campaigns": [
   {
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 259,
+   "views": 268,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.29,
+   "earnings": 1.34,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,7 +603,7 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 91,
+     "v": 100,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
@@ -2608,12 +2608,18 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 12:25 م",
+  "stamp": "1 يناير 2027، 12:55 م",
   "items": [
+   {
+    "who": "كل الحملات",
+    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
+    "when": "18 دقايق",
+    "at": "2027-01-01T10:36:48Z"
+   },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "26 دقايق",
+    "when": "57 دقايق",
     "at": "2027-01-01T09:58:08Z"
    },
    {
@@ -2625,19 +2631,13 @@
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "ساعة",
-    "at": "2027-01-01T08:52:26Z"
-   },
-   {
-    "who": "كل الحملات",
-    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
     "when": "ساعتين",
-    "at": "2027-01-01T08:17:35Z"
+    "at": "2027-01-01T08:52:26Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T07:41:36Z"
    }
   ],

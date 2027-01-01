@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2027-01-01T01:47:43+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 1:47 ص",
+ "refreshed_at": "2027-01-01T02:18:03+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 2:18 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 182,
-  "pending": 139,
-  "approved": 7,
+  "submissions": 183,
+  "pending": 138,
+  "approved": 9,
   "rejected": 36,
-  "views": 3211,
-  "earnings": 5.85
+  "views": 3227,
+  "earnings": 5.88
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 817,
+   "views": 824,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 2.04,
+   "earnings": 2.06,
    "clips": [
     {
      "p": "يوتيوب",
@@ -58,7 +58,7 @@
      "a": "@ahmedhamza3123",
      "t": "Why do women call good men corny. @AugustMoor",
      "s": "pending",
-     "v": 40,
+     "v": 41,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725416711830244629",
      "dur": 22,
      "at": "2026-12-31T10:47:06.000Z"
@@ -68,7 +68,7 @@
      "a": "@ahmed.hamza9884",
      "t": "Instability is one of the biggest fears from a lot of girls and a lot of women. @AugustMoor",
      "s": "pending",
-     "v": 7,
+     "v": 13,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725515338888088852",
      "dur": 15,
      "at": "2026-12-31T17:14:29.000Z"
@@ -638,12 +638,12 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 45,
-    "pending": 2,
-    "approved": 7,
+    "total": 46,
+    "pending": 1,
+    "approved": 9,
     "rejected": 36
    },
-   "views": 707,
+   "views": 708,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -666,7 +666,7 @@
      "a": "@ahmedhamza3123",
      "t": "made for mobile and free to play follow @antihero_studios #ad #MISFITZ",
      "s": "rejected",
-     "v": 144,
+     "v": 145,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725220708539796754",
      "dur": 16,
      "at": "2026-12-30T22:13:36.000Z"
@@ -894,8 +894,18 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
-     "t": "he said he'd be friendly #ad #MISFITZ",
+     "t": "glitch storm, a convoy and the circle closing all at once #ad #MISFITZ",
      "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=jb-IqeZoIDY",
+     "dur": 24,
+     "at": "2027-01-01T00:13:08.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "he said he'd be friendly #ad #MISFITZ",
+     "s": "approved",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=w-kDLwW31ZM",
      "dur": 22,
@@ -905,7 +915,7 @@
      "p": "يوتيوب",
      "a": "Dictarico",
      "t": "mines are broken if they are stacked where nobody looks #ad #MISFITZ",
-     "s": "pending",
+     "s": "approved",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=OEAyGUy17pE",
      "dur": 26,
@@ -1126,7 +1136,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 169,
+   "views": 177,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1143,7 +1153,7 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.25,
+   "earnings": 0.27,
    "clips": [
     {
      "p": "تيك توك",
@@ -1170,7 +1180,7 @@
      "a": "@ahmed.hamza9884",
      "t": "Ad: I'm paid by GROWEFX to share this clip. One honest question changes the plan. #GROWEFX",
      "s": "pending",
-     "v": 6,
+     "v": 14,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725548329400126741",
      "dur": 17,
      "at": "2026-12-31T19:14:29.000Z"
@@ -2538,24 +2548,24 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 1:47 ص",
+  "stamp": "1 يناير 2027، 2:18 ص",
   "items": [
    {
     "who": "خط يوتيوب",
     "stage": "بيرفع المقاطع على يوتيوب ويقدّمها على الحملة",
-    "when": "دلوقتي",
-    "at": "2026-12-31T23:47:32Z"
+    "when": "3 دقايق",
+    "at": "2027-01-01T00:14:40Z"
    },
    {
     "who": "محرك التقطيع",
     "stage": "بيقطّع المقاطع من جديد بجودة أعلى",
-    "when": "دلوقتي",
-    "at": "2026-12-31T23:47:10Z"
+    "when": "29 دقايق",
+    "at": "2026-12-31T23:48:25Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "35 دقايق",
+    "when": "ساعة",
     "at": "2026-12-31T23:12:43Z"
    }
   ],

@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T08:52:38+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 8:52 ص",
+ "refreshed_at": "2027-01-01T09:23:10+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 9:23 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3777,
-  "earnings": 7.02
+  "views": 3780,
+  "earnings": 7.03
  },
  "campaigns": [
   {
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 247,
+   "views": 250,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.23,
+   "earnings": 1.25,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,10 +603,20 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 80,
+     "v": 82,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725726811019169045",
+     "dur": 18,
+     "at": "2027-01-01T06:47:22.000Z"
     },
     {
      "p": "إنستجرام",
@@ -617,16 +627,6 @@
      "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/",
      "dur": 11,
      "at": "2026-12-31T12:42:27.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725726811019169045",
-     "dur": 18,
-     "at": "2027-01-01T06:47:22.000Z"
     },
     {
      "p": "تيك توك",
@@ -2608,24 +2608,30 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 8:52 ص",
+  "stamp": "1 يناير 2027، 9:23 ص",
   "items": [
+   {
+    "who": "إيميلات الحملات",
+    "stage": "بيراقب الإيميل على أي جديد من الحملات",
+    "when": "دلوقتي",
+    "at": "2027-01-01T07:21:14Z"
+   },
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "دلوقتي",
-    "at": "2027-01-01T06:52:31Z"
+    "when": "22 دقايق",
+    "at": "2027-01-01T07:00:49Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "4 دقايق",
+    "when": "34 دقايق",
     "at": "2027-01-01T06:48:13Z"
    },
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "13 دقايق",
+    "when": "44 دقايق",
     "at": "2027-01-01T06:38:47Z"
    },
    {
@@ -2633,12 +2639,6 @@
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
     "when": "ساعتين",
     "at": "2027-01-01T04:27:44Z"
-   },
-   {
-    "who": "الديجست",
-    "stage": "بيجهّز ديجست النهارده",
-    "when": "ساعتين",
-    "at": "2027-01-01T03:56:20Z"
    }
   ],
   "blocked": []

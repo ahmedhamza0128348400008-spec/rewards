@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2027-01-01T16:28:00+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 4:28 م",
+ "refreshed_at": "2027-01-01T16:58:31+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 4:58 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 189,
-  "pending": 140,
+  "submissions": 191,
+  "pending": 142,
   "approved": 13,
   "rejected": 36,
-  "views": 3822,
-  "earnings": 7.17
+  "views": 3842,
+  "earnings": 7.27
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 938,
+   "views": 940,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 2.34,
+   "earnings": 2.35,
    "clips": [
     {
      "p": "يوتيوب",
@@ -108,7 +108,7 @@
      "a": "@ahmed.hamza9884",
      "t": "Most people date the same person with a different name. @AugustMoor",
      "s": "pending",
-     "v": 4,
+     "v": 6,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
      "dur": 13,
      "at": "2026-12-31T17:23:26.000Z"
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 272,
+   "views": 290,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.36,
+   "earnings": 1.45,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,7 +603,7 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 104,
+     "v": 122,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
@@ -658,8 +658,8 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 49,
-    "pending": 0,
+    "total": 50,
+    "pending": 1,
     "approved": 13,
     "rejected": 36
    },
@@ -940,6 +940,16 @@
      "u": "https://www.youtube.com/watch?v=gOi9iSYJGBc",
      "dur": 15,
      "at": "2026-12-30T20:25:34.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "The devs had one message for the global launch. #ad #MISFITZ",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=85Ep0qrU0mA",
+     "dur": 26,
+     "at": "2027-01-01T14:57:30.000Z"
     },
     {
      "p": "يوتيوب",
@@ -2267,8 +2277,8 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 3,
-    "pending": 3,
+    "total": 4,
+    "pending": 4,
     "approved": 0,
     "rejected": 0
    },
@@ -2290,6 +2300,16 @@
    "cap": 150.0,
    "earnings": 0.0,
    "clips": [
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "Ask your AI agent to plan your week",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=YwQWiOh9uUQ",
+     "dur": 24,
+     "at": "2027-01-01T14:54:10.000Z"
+    },
     {
      "p": "يوتيوب",
      "a": "Dictarico",
@@ -2608,37 +2628,37 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 4:28 م",
+  "stamp": "1 يناير 2027، 4:58 م",
   "items": [
    {
-    "who": "كل الحملات",
-    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "8 دقايق",
-    "at": "2027-01-01T14:19:12Z"
-   },
-   {
-    "who": "التعليقات",
-    "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "22 دقايق",
-    "at": "2027-01-01T14:05:10Z"
-   },
-   {
-    "who": "تذكير الصلاة",
-    "stage": "بيتابع تذكير الصلاة",
-    "when": "ساعة",
-    "at": "2027-01-01T12:50:27Z"
-   },
-   {
-    "who": "إيميلات الحملات",
-    "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "ساعتين",
-    "at": "2027-01-01T11:56:47Z"
+    "who": "محرك التقطيع",
+    "stage": "بيقطّع المقاطع من جديد بجودة أعلى",
+    "when": "دلوقتي",
+    "at": "2027-01-01T14:58:29Z"
    },
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "5 ساعات",
-    "at": "2027-01-01T08:52:26Z"
+    "when": "دلوقتي",
+    "at": "2027-01-01T14:58:29Z"
+   },
+   {
+    "who": "كل الحملات",
+    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
+    "when": "دلوقتي",
+    "at": "2027-01-01T14:58:23Z"
+   },
+   {
+    "who": "خط تيك توك",
+    "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
+    "when": "دلوقتي",
+    "at": "2027-01-01T14:58:19Z"
+   },
+   {
+    "who": "رفع إنستجرام",
+    "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
+    "when": "دلوقتي",
+    "at": "2027-01-01T14:57:43Z"
    }
   ],
   "blocked": []

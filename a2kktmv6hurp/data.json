@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T14:26:53+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 2:26 م",
+ "refreshed_at": "2027-01-01T14:57:07+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 2:57 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3813,
-  "earnings": 7.16
+  "views": 3816,
+  "earnings": 7.17
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 937,
+   "views": 938,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -104,6 +104,16 @@
      "at": "2026-12-31T10:58:58.000Z"
     },
     {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Most people date the same person with a different name. @AugustMoor",
+     "s": "pending",
+     "v": 4,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
+     "dur": 13,
+     "at": "2026-12-31T17:23:26.000Z"
+    },
+    {
      "p": "يوتيوب",
      "a": "Dictarico",
      "t": "Why women call good men corny, and what they actually want instead",
@@ -112,16 +122,6 @@
      "u": "https://www.youtube.com/watch?v=uGSIbttxrgM",
      "dur": 24,
      "at": "2026-12-30T19:20:01.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Most people date the same person with a different name. @AugustMoor",
-     "s": "pending",
-     "v": 3,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
-     "dur": 13,
-     "at": "2026-12-31T17:23:26.000Z"
     },
     {
      "p": "يوتيوب",
@@ -368,7 +368,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1349,
+   "views": 1350,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -391,7 +391,7 @@
      "a": "Dictarico",
      "t": "Nobody knows what you're going through. Keep working.",
      "s": "pending",
-     "v": 1307,
+     "v": 1308,
      "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w",
      "dur": 25,
      "at": "2026-12-30T18:11:45.000Z"
@@ -1186,7 +1186,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 183,
+   "views": 184,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -1203,14 +1203,14 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.27,
+   "earnings": 0.28,
    "clips": [
     {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
      "t": "oh come on that was my run in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "pending",
-     "v": 102,
+     "v": 103,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725388608194055431",
      "dur": 14,
      "at": "2026-12-31T08:54:47.000Z"
@@ -2608,12 +2608,18 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 2:26 م",
+  "stamp": "1 يناير 2027، 2:57 م",
   "items": [
+   {
+    "who": "تذكير الصلاة",
+    "stage": "بيتابع تذكير الصلاة",
+    "when": "6 دقايق",
+    "at": "2027-01-01T12:50:27Z"
+   },
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "30 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T11:56:47Z"
    },
    {
@@ -2621,12 +2627,6 @@
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
     "when": "ساعة",
     "at": "2027-01-01T11:18:28Z"
-   },
-   {
-    "who": "تذكير الصلاة",
-    "stage": "بيتابع تذكير الصلاة",
-    "when": "ساعتين",
-    "at": "2027-01-01T09:58:08Z"
    },
    {
     "who": "التعليقات",
@@ -2637,7 +2637,7 @@
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "3 ساعات",
+    "when": "4 ساعات",
     "at": "2027-01-01T08:52:26Z"
    }
   ],

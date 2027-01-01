@@ -1,17 +1,169 @@
 {
- "refreshed_at": "2027-01-01T18:29:22+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 6:29 م",
+ "refreshed_at": "2027-01-01T18:59:48+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 6:59 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 195,
-  "pending": 146,
+  "submissions": 198,
+  "pending": 149,
   "approved": 13,
   "rejected": 36,
-  "views": 3916,
-  "earnings": 7.63
+  "views": 4104,
+  "earnings": 8.56
  },
  "campaigns": [
+  {
+   "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
+   "name": "Cloud Girl Movie Clipping",
+   "org": "Eclipse",
+   "status": "active",
+   "status_label": "نشطة",
+   "status_closed": false,
+   "subs": {
+    "total": 12,
+    "pending": 12,
+    "approved": 0,
+    "rejected": 0
+   },
+   "views": 544,
+   "rate_label": "$5.00/1K",
+   "top_rate": 5.0,
+   "rate_groups": [
+    {
+     "rate": 5.0,
+     "cap": 750.0,
+     "platforms": [
+      "تيك توك",
+      "إنستجرام"
+     ]
+    }
+   ],
+   "cap_label": "حد $750 لكل مقطع",
+   "cap": 750.0,
+   "earnings": 2.72,
+   "clips": [
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "Everything he builds works. At least once. Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
+     "s": "pending",
+     "v": 198,
+     "u": "https://www.instagram.com/reel/DhqJ6fLQSPR/",
+     "dur": 12,
+     "at": "2027-01-01T15:46:35.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "Why they call him Airbag. Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 166,
+     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/",
+     "dur": 12,
+     "at": "2026-12-31T19:49:09.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
+     "s": "pending",
+     "v": 124,
+     "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
+     "dur": 16,
+     "at": "2027-01-01T00:57:29.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "\"If you're trying to give me a panic attack, you're doing an excellent job.\" Cloud Girl, in theaters January 8 #CloudGir",
+     "s": "pending",
+     "v": 54,
+     "u": "https://www.instagram.com/reel/DhqE2C-BS8g/",
+     "dur": 11,
+     "at": "2027-01-01T15:03:03.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725726811019169045",
+     "dur": 18,
+     "at": "2027-01-01T06:47:22.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "A look inside the recording booth for Cloud Girl. In theaters January 8. #CloudGirl",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/",
+     "dur": 11,
+     "at": "2026-12-31T12:42:27.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad Posted via Byvano · byvano.com",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhqQTGWHCB2/",
+     "dur": 18,
+     "at": "2027-01-01T16:56:40.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "\"The best thing ever.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhqNYFUh9Qz/",
+     "dur": 12,
+     "at": "2027-01-01T16:38:40.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "An excellent job at what, exactly? Cloud Girl is in theaters January 8. #CloudGirl #ad",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725865930600762631",
+     "dur": 11,
+     "at": "2027-01-01T15:48:13.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725854534139972871",
+     "dur": 18,
+     "at": "2027-01-01T15:04:07.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "How on earth can a guinea pig talk? Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908",
+     "dur": 18,
+     "at": "2026-12-31T16:08:50.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Her parents were heroes. Now it's her turn. Cloud Girl, in theaters January 8 #CloudGirl",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044",
+     "dur": 12,
+     "at": "2026-12-31T16:05:47.000Z"
+    }
+   ]
+  },
   {
    "id": "d425dd80-81d0-41ca-8d1e-b9a91660fd62",
    "name": "MoorHouse Media Network - $2.50 CPM",
@@ -25,7 +177,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 943,
+   "views": 945,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -88,7 +240,7 @@
      "a": "@ahmed.hamza9884",
      "t": "Most people date the same person with a different name. @AugustMoor",
      "s": "pending",
-     "v": 9,
+     "v": 11,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
      "dur": 13,
      "at": "2026-12-31T17:23:26.000Z"
@@ -559,138 +711,6 @@
    ]
   },
   {
-   "id": "97fc912b-9c74-4b32-91cf-6e944f87f878",
-   "name": "Cloud Girl Movie Clipping",
-   "org": "Eclipse",
-   "status": "active",
-   "status_label": "نشطة",
-   "status_closed": false,
-   "subs": {
-    "total": 10,
-    "pending": 10,
-    "approved": 0,
-    "rejected": 0
-   },
-   "views": 359,
-   "rate_label": "$5.00/1K",
-   "top_rate": 5.0,
-   "rate_groups": [
-    {
-     "rate": 5.0,
-     "cap": 750.0,
-     "platforms": [
-      "تيك توك",
-      "إنستجرام"
-     ]
-    }
-   ],
-   "cap_label": "حد $750 لكل مقطع",
-   "cap": 750.0,
-   "earnings": 1.79,
-   "clips": [
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "Why they call him Airbag. Cloud Girl, in theaters January 8 #CloudGirl",
-     "s": "pending",
-     "v": 166,
-     "u": "https://www.instagram.com/reel/DhoAjTOQRxZ/",
-     "dur": 12,
-     "at": "2026-12-31T19:49:09.000Z"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
-     "s": "pending",
-     "v": 124,
-     "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
-     "dur": 16,
-     "at": "2027-01-01T00:57:29.000Z"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "\"If you're trying to give me a panic attack, you're doing an excellent job.\" Cloud Girl, in theaters January 8 #CloudGir",
-     "s": "pending",
-     "v": 54,
-     "u": "https://www.instagram.com/reel/DhqE2C-BS8g/",
-     "dur": 11,
-     "at": "2027-01-01T15:03:03.000Z"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "Everything he builds works. At least once. Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
-     "s": "pending",
-     "v": 13,
-     "u": "https://www.instagram.com/reel/DhqJ6fLQSPR/",
-     "dur": 12,
-     "at": "2027-01-01T15:46:35.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725726811019169045",
-     "dur": 18,
-     "at": "2027-01-01T06:47:22.000Z"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "A look inside the recording booth for Cloud Girl. In theaters January 8. #CloudGirl",
-     "s": "pending",
-     "v": 1,
-     "u": "https://www.instagram.com/reel/DhnP9q2p1WJ/",
-     "dur": 11,
-     "at": "2026-12-31T12:42:27.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "An excellent job at what, exactly? Cloud Girl is in theaters January 8. #CloudGirl #ad",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725865930600762631",
-     "dur": 11,
-     "at": "2027-01-01T15:48:13.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725854534139972871",
-     "dur": 18,
-     "at": "2027-01-01T15:04:07.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "How on earth can a guinea pig talk? Cloud Girl, in theaters January 8 #CloudGirl",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725500306087365908",
-     "dur": 18,
-     "at": "2026-12-31T16:08:50.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Her parents were heroes. Now it's her turn. Cloud Girl, in theaters January 8 #CloudGirl",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725499664467873044",
-     "dur": 12,
-     "at": "2026-12-31T16:05:47.000Z"
-    }
-   ]
-  },
-  {
    "id": "efcdffcc-d036-4553-97eb-b85f5adb5b84",
    "name": "MISFITZ Clipping | $1,000 Budget",
    "org": "Clipping Collective",
@@ -698,12 +718,12 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 50,
-    "pending": 1,
+    "total": 51,
+    "pending": 2,
     "approved": 13,
     "rejected": 36
    },
-   "views": 840,
+   "views": 841,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -736,7 +756,7 @@
      "a": "@ahmedhamza3123",
      "t": "the editor did it again in misfitz #ad #MISFITZ follow @antihero_studios",
      "s": "rejected",
-     "v": 123,
+     "v": 124,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725265625978785025",
      "dur": 14,
      "at": "2026-12-31T01:00:48.000Z"
@@ -980,6 +1000,16 @@
      "u": "https://www.youtube.com/watch?v=gOi9iSYJGBc",
      "dur": 15,
      "at": "2026-12-30T20:25:34.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "#ad #MISFITZ a free mobile extraction shooter, and the devs playtest it in public. Official MISFITZ footage. @antihero_s",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725882823474679046",
+     "dur": 25,
+     "at": "2027-01-01T16:52:21.000Z"
     },
     {
      "p": "يوتيوب",
@@ -2668,37 +2698,37 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 6:29 م",
+  "stamp": "1 يناير 2027، 6:59 م",
   "items": [
    {
-    "who": "كل الحملات",
-    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
+    "who": "Flat-fee producer",
+    "stage": "بيشتغل عليه",
     "when": "دلوقتي",
-    "at": "2027-01-01T16:29:18Z"
+    "at": "2027-01-01T16:59:40Z"
    },
    {
     "who": "رفع إنستجرام",
     "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "9 دقايق",
-    "at": "2027-01-01T16:19:47Z"
+    "when": "دلوقتي",
+    "at": "2027-01-01T16:59:36Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "13 دقايق",
-    "at": "2027-01-01T16:16:03Z"
+    "when": "دلوقتي",
+    "at": "2027-01-01T16:59:30Z"
    },
    {
-    "who": "إيميلات الحملات",
-    "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "ساعة",
-    "at": "2027-01-01T15:09:59Z"
+    "who": "MISFITZ",
+    "stage": "بيشتغل على المقاطع",
+    "when": "دلوقتي",
+    "at": "2027-01-01T16:59:22Z"
    },
    {
-    "who": "تذكير الصلاة",
-    "stage": "بيتابع تذكير الصلاة",
-    "when": "ساعة",
-    "at": "2027-01-01T15:07:57Z"
+    "who": "كل الحملات",
+    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
+    "when": "دلوقتي",
+    "at": "2027-01-01T16:58:34Z"
    }
   ],
   "blocked": []

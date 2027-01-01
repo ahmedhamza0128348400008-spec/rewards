@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2027-01-01T20:30:53+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 8:30 م",
+ "refreshed_at": "2027-01-01T21:05:34+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 9:05 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 207,
-  "pending": 152,
-  "approved": 19,
+  "submissions": 211,
+  "pending": 155,
+  "approved": 20,
   "rejected": 36,
-  "views": 4306,
-  "earnings": 9.17
+  "views": 4348,
+  "earnings": 9.24
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 646,
+   "views": 652,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -40,7 +40,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 3.23,
+   "earnings": 3.26,
    "clips": [
     {
      "p": "إنستجرام",
@@ -77,7 +77,7 @@
      "a": "",
      "t": "\"If you're trying to give me a panic attack, you're doing an excellent job.\" Cloud Girl, in theaters January 8 #CloudGir",
      "s": "pending",
-     "v": 85,
+     "v": 91,
      "u": "https://www.instagram.com/reel/DhqE2C-BS8g/",
      "dur": 11,
      "at": "2027-01-01T15:03:03.000Z"
@@ -718,12 +718,12 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 60,
-    "pending": 5,
-    "approved": 19,
+    "total": 64,
+    "pending": 8,
+    "approved": 20,
     "rejected": 36
    },
-   "views": 937,
+   "views": 973,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -739,7 +739,7 @@
    ],
    "cap_label": "حد $150 لكل مقطع",
    "cap": 150.0,
-   "earnings": 0.94,
+   "earnings": 0.97,
    "clips": [
     {
      "p": "تيك توك",
@@ -772,6 +772,16 @@
      "at": "2026-12-30T22:12:51.000Z"
     },
     {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "#ad #MISFITZ a free mobile extraction shooter, and the devs playtest it in public. Official MISFITZ footage. @antihero.s",
+     "s": "pending",
+     "v": 114,
+     "u": "https://www.instagram.com/reel/DhqYEQPQd8a/",
+     "dur": 22,
+     "at": "2027-01-01T17:50:30.000Z"
+    },
+    {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
      "t": "double slashers in a mythic keycard room #ad #MISFITZ follow @antihero_studios",
@@ -790,16 +800,6 @@
      "u": "https://www.youtube.com/watch?v=jb-IqeZoIDY",
      "dur": 24,
      "at": "2027-01-01T00:13:08.000Z"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "#ad #MISFITZ a free mobile extraction shooter, and the devs playtest it in public. Official MISFITZ footage. @antihero.s",
-     "s": "pending",
-     "v": 79,
-     "u": "https://www.instagram.com/reel/DhqYEQPQd8a/",
-     "dur": 22,
-     "at": "2027-01-01T17:50:30.000Z"
     },
     {
      "p": "يوتيوب",
@@ -984,6 +984,16 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
+     "t": "whole squad into the mythic keycard room follow @CinderRaider #ad #MISFITZ",
+     "s": "approved",
+     "v": 1,
+     "u": "https://www.youtube.com/watch?v=Y-jTx46-z6w",
+     "dur": 23,
+     "at": "2027-01-01T02:21:13.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
      "t": "meet FERA 🎤 hook them, drag them in, spin the mic follow @Antihero_Studios #ad #MISFITZ",
      "s": "approved",
      "v": 1,
@@ -1034,8 +1044,48 @@
     {
      "p": "يوتيوب",
      "a": "Dictarico",
-     "t": "12 people made this and it is going global #ad #MISFITZ",
+     "t": "he called me out for a 1v1 #ad #MISFITZ",
      "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=JqIWXuSTOZU",
+     "dur": 24,
+     "at": "2027-01-01T19:04:04.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "which way do you spin fera's ultimate #ad #MISFITZ",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=bTJGfn94r-E",
+     "dur": 25,
+     "at": "2027-01-01T19:02:50.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "i brought an army into the mythic room #ad #MISFITZ",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.youtube.com/watch?v=hMoHtqpn4bM",
+     "dur": 27,
+     "at": "2027-01-01T18:58:08.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "#ad #MISFITZ a free mobile extraction shooter, and the devs playtest it in public. Official MISFITZ footage. @antihero.s",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhqeU_TAGEC/",
+     "dur": 26,
+     "at": "2027-01-01T18:46:00.000Z"
+    },
+    {
+     "p": "يوتيوب",
+     "a": "Dictarico",
+     "t": "12 people made this and it is going global #ad #MISFITZ",
+     "s": "approved",
      "v": 0,
      "u": "https://www.youtube.com/watch?v=Pv7vhBp3rMw",
      "dur": 26,
@@ -1110,16 +1160,6 @@
      "u": "https://www.youtube.com/watch?v=85Ep0qrU0mA",
      "dur": 26,
      "at": "2027-01-01T14:57:30.000Z"
-    },
-    {
-     "p": "يوتيوب",
-     "a": "Dictarico",
-     "t": "whole squad into the mythic keycard room follow @CinderRaider #ad #MISFITZ",
-     "s": "approved",
-     "v": 0,
-     "u": "https://www.youtube.com/watch?v=Y-jTx46-z6w",
-     "dur": 23,
-     "at": "2027-01-01T02:21:13.000Z"
     },
     {
      "p": "يوتيوب",
@@ -2788,37 +2828,37 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 8:30 م",
+  "stamp": "1 يناير 2027، 9:05 م",
   "items": [
    {
-    "who": "خط تيك توك",
-    "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "3 دقايق",
-    "at": "2027-01-01T18:27:47Z"
+    "who": "حملات جديدة",
+    "stage": "بيدوّر على حملات فيها فيديوهات تنفع للشغل",
+    "when": "دلوقتي",
+    "at": "2027-01-01T19:05:28Z"
    },
    {
     "who": "MISFITZ",
     "stage": "بيشتغل على المقاطع",
-    "when": "17 دقايق",
-    "at": "2027-01-01T18:13:38Z"
+    "when": "دلوقتي",
+    "at": "2027-01-01T19:05:22Z"
+   },
+   {
+    "who": "GROWEFX",
+    "stage": "بيشتغل على المقاطع",
+    "when": "دلوقتي",
+    "at": "2027-01-01T19:05:05Z"
    },
    {
     "who": "Flat-fee producer",
     "stage": "بيشتغل عليه",
-    "when": "19 دقايق",
-    "at": "2027-01-01T18:11:12Z"
+    "when": "دلوقتي",
+    "at": "2027-01-01T19:04:36Z"
    },
    {
     "who": "Fast-money scout",
     "stage": "بيشتغل عليه",
-    "when": "31 دقايق",
-    "at": "2027-01-01T17:58:57Z"
-   },
-   {
-    "who": "كل الحملات",
-    "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "36 دقايق",
-    "at": "2027-01-01T17:54:21Z"
+    "when": "دلوقتي",
+    "at": "2027-01-01T19:04:31Z"
    }
   ],
   "blocked": []

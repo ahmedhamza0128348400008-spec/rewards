@@ -1,15 +1,15 @@
 {
- "refreshed_at": "2027-01-01T17:28:44+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 5:28 م",
+ "refreshed_at": "2027-01-01T17:59:22+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 5:59 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
-  "submissions": 193,
-  "pending": 144,
+  "submissions": 195,
+  "pending": 146,
   "approved": 13,
   "rejected": 36,
-  "views": 3842,
-  "earnings": 7.27
+  "views": 3888,
+  "earnings": 7.49
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 940,
+   "views": 943,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -41,7 +41,7 @@
    ],
    "cap_label": "حد $250 لكل مقطع",
    "cap": 250.0,
-   "earnings": 2.35,
+   "earnings": 2.36,
    "clips": [
     {
      "p": "يوتيوب",
@@ -84,6 +84,16 @@
      "at": "2026-12-31T17:14:29.000Z"
     },
     {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
+     "t": "Most people date the same person with a different name. @AugustMoor",
+     "s": "pending",
+     "v": 9,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
+     "dur": 13,
+     "at": "2026-12-31T17:23:26.000Z"
+    },
+    {
      "p": "يوتيوب",
      "a": "Dictarico",
      "t": "Studs are not out here claiming to be men. @AugustMoor",
@@ -102,16 +112,6 @@
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420204657773831",
      "dur": 24,
      "at": "2026-12-31T10:58:58.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmed.hamza9884",
-     "t": "Most people date the same person with a different name. @AugustMoor",
-     "s": "pending",
-     "v": 6,
-     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725519304317357333",
-     "dur": 13,
-     "at": "2026-12-31T17:23:26.000Z"
     },
     {
      "p": "يوتيوب",
@@ -566,12 +566,12 @@
    "status_label": "نشطة",
    "status_closed": false,
    "subs": {
-    "total": 8,
-    "pending": 8,
+    "total": 10,
+    "pending": 10,
     "approved": 0,
     "rejected": 0
    },
-   "views": 290,
+   "views": 333,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.45,
+   "earnings": 1.66,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,10 +603,20 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 122,
+     "v": 124,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "\"If you're trying to give me a panic attack, you're doing an excellent job.\" Cloud Girl, in theaters January 8 #CloudGir",
+     "s": "pending",
+     "v": 41,
+     "u": "https://www.instagram.com/reel/DhqE2C-BS8g/",
+     "dur": 11,
+     "at": "2027-01-01T15:03:03.000Z"
     },
     {
      "p": "تيك توك",
@@ -631,22 +641,32 @@
     {
      "p": "تيك توك",
      "a": "@ahmed.hamza9884",
+     "t": "An excellent job at what, exactly? Cloud Girl is in theaters January 8. #CloudGirl #ad",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725865930600762631",
+     "dur": 11,
+     "at": "2027-01-01T15:48:13.000Z"
+    },
+    {
+     "p": "إنستجرام",
+     "a": "",
+     "t": "Everything he builds works. At least once. Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
+     "s": "pending",
+     "v": 0,
+     "u": "https://www.instagram.com/reel/DhqJ6fLQSPR/",
+     "dur": 12,
+     "at": "2027-01-01T15:46:35.000Z"
+    },
+    {
+     "p": "تيك توك",
+     "a": "@ahmed.hamza9884",
      "t": "A friend who can fly. Cloud Girl is in theaters January 8. #CloudGirl #ad",
      "s": "pending",
      "v": 0,
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725854534139972871",
      "dur": 18,
      "at": "2027-01-01T15:04:07.000Z"
-    },
-    {
-     "p": "إنستجرام",
-     "a": "",
-     "t": "\"If you're trying to give me a panic attack, you're doing an excellent job.\" Cloud Girl, in theaters January 8 #CloudGir",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.instagram.com/reel/DhqE2C-BS8g/",
-     "dur": 11,
-     "at": "2027-01-01T15:03:03.000Z"
     },
     {
      "p": "تيك توك",
@@ -2648,37 +2668,37 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 5:28 م",
+  "stamp": "1 يناير 2027، 5:59 م",
   "items": [
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
     "when": "دلوقتي",
-    "at": "2027-01-01T15:28:36Z"
+    "at": "2027-01-01T15:57:33Z"
    },
    {
     "who": "خط تيك توك",
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "دلوقتي",
-    "at": "2027-01-01T15:28:29Z"
+    "when": "2 دقايق",
+    "at": "2027-01-01T15:57:02Z"
+   },
+   {
+    "who": "رفع إنستجرام",
+    "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
+    "when": "12 دقايق",
+    "at": "2027-01-01T15:46:48Z"
    },
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "18 دقايق",
+    "when": "49 دقايق",
     "at": "2027-01-01T15:09:59Z"
    },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "20 دقايق",
+    "when": "51 دقايق",
     "at": "2027-01-01T15:07:57Z"
-   },
-   {
-    "who": "رفع إنستجرام",
-    "stage": "بيدوّر على طريقة يرفع بيها الريلز من غير الموبايل",
-    "when": "25 دقايق",
-    "at": "2027-01-01T15:03:23Z"
    }
   ],
   "blocked": []

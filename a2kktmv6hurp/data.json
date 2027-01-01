@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T10:54:02+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 10:54 ص",
+ "refreshed_at": "2027-01-01T11:24:23+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 11:24 ص",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,7 +8,7 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3785,
+  "views": 3786,
   "earnings": 7.05
  },
  "campaigns": [
@@ -663,7 +663,7 @@
     "approved": 13,
     "rejected": 36
    },
-   "views": 831,
+   "views": 832,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -832,6 +832,16 @@
      "at": "2026-12-30T19:19:13.000Z"
     },
     {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "he said he'd be friendly #ad #MISFITZ @antihero_studios follow @CinderRaider",
+     "s": "approved",
+     "v": 2,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037",
+     "dur": 21,
+     "at": "2026-12-31T22:05:04.000Z"
+    },
+    {
      "p": "يوتيوب",
      "a": "9889not sure",
      "t": "MISFITZ: you can team up",
@@ -870,16 +880,6 @@
      "u": "https://www.youtube.com/watch?v=As5UFcJXpMY",
      "dur": 24,
      "at": "2027-01-01T01:40:47.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "he said he'd be friendly #ad #MISFITZ @antihero_studios follow @CinderRaider",
-     "s": "approved",
-     "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037",
-     "dur": 21,
-     "at": "2026-12-31T22:05:04.000Z"
     },
     {
      "p": "تيك توك",
@@ -2608,24 +2608,24 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 10:54 ص",
+  "stamp": "1 يناير 2027، 11:24 ص",
   "items": [
    {
     "who": "التعليقات",
     "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "دلوقتي",
-    "at": "2027-01-01T08:53:54Z"
+    "when": "17 دقايق",
+    "at": "2027-01-01T09:06:36Z"
    },
    {
     "who": "YOOBOX",
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
-    "when": "دلوقتي",
+    "when": "31 دقايق",
     "at": "2027-01-01T08:52:26Z"
    },
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "36 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T08:17:35Z"
    },
    {
@@ -2637,7 +2637,7 @@
    {
     "who": "إيميلات الحملات",
     "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T07:21:14Z"
    }
   ],

@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T12:55:30+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 12:55 م",
+ "refreshed_at": "2027-01-01T13:28:07+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 1:28 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3805,
-  "earnings": 7.13
+  "views": 3807,
+  "earnings": 7.14
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 935,
+   "views": 936,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -215,6 +215,16 @@
     },
     {
      "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "You don't have to bring women down to make your point. @AugustMoor",
+     "s": "pending",
+     "v": 1,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417265499294982",
+     "dur": 22,
+     "at": "2026-12-31T10:59:55.000Z"
+    },
+    {
+     "p": "تيك توك",
      "a": "@ahmed.hamza9884",
      "t": "Look at the man on my arm look at what he bought for me. @AugustMoor",
      "s": "pending",
@@ -262,16 +272,6 @@
      "u": "https://www.tiktok.com/@ahmed.hamza9884/video/7725414276831202580",
      "dur": 22,
      "at": "2026-12-31T11:00:25.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "You don't have to bring women down to make your point. @AugustMoor",
-     "s": "pending",
-     "v": 0,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725417265499294982",
-     "dur": 22,
-     "at": "2026-12-31T10:59:55.000Z"
     },
     {
      "p": "تيك توك",
@@ -368,7 +368,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 1348,
+   "views": 1349,
    "rate_label": "$1.50/1K",
    "top_rate": 1.5,
    "rate_groups": [
@@ -391,7 +391,7 @@
      "a": "Dictarico",
      "t": "Nobody knows what you're going through. Keep working.",
      "s": "pending",
-     "v": 1306,
+     "v": 1307,
      "u": "https://www.youtube.com/watch?v=lQ75eIlvJ2w",
      "dur": 25,
      "at": "2026-12-30T18:11:45.000Z"
@@ -2608,24 +2608,24 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 12:55 م",
+  "stamp": "1 يناير 2027، 1:28 م",
   "items": [
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "18 دقايق",
-    "at": "2027-01-01T10:36:48Z"
+    "when": "9 دقايق",
+    "at": "2027-01-01T11:18:28Z"
    },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "57 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T09:58:08Z"
    },
    {
     "who": "التعليقات",
     "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T09:06:36Z"
    },
    {

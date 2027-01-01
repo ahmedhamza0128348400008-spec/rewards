@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T13:56:17+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 1:56 م",
+ "refreshed_at": "2027-01-01T14:26:53+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 2:26 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,8 +8,8 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3808,
-  "earnings": 7.14
+  "views": 3813,
+  "earnings": 7.16
  },
  "campaigns": [
   {
@@ -25,7 +25,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 936,
+   "views": 937,
    "rate_label": "$2.50/1K",
    "top_rate": 2.5,
    "rate_groups": [
@@ -98,7 +98,7 @@
      "a": "@ahmedhamza3123",
      "t": "If a woman is called difficult she is usually just holding him accountable. @AugustMoor",
      "s": "pending",
-     "v": 6,
+     "v": 7,
      "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725420204657773831",
      "dur": 24,
      "at": "2026-12-31T10:58:58.000Z"
@@ -571,7 +571,7 @@
     "approved": 0,
     "rejected": 0
    },
-   "views": 268,
+   "views": 272,
    "rate_label": "$5.00/1K",
    "top_rate": 5.0,
    "rate_groups": [
@@ -586,7 +586,7 @@
    ],
    "cap_label": "حد $750 لكل مقطع",
    "cap": 750.0,
-   "earnings": 1.34,
+   "earnings": 1.36,
    "clips": [
     {
      "p": "إنستجرام",
@@ -603,7 +603,7 @@
      "a": "",
      "t": "\"I'm not a frequent flyer.\" Cloud Girl, in theaters January 8 #CloudGirl Posted via Byvano · byvano.com",
      "s": "pending",
-     "v": 100,
+     "v": 104,
      "u": "https://www.instagram.com/reel/DhokJAqPK-d/",
      "dur": 16,
      "at": "2027-01-01T00:57:29.000Z"
@@ -2608,24 +2608,30 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 1:56 م",
+  "stamp": "1 يناير 2027، 2:26 م",
   "items": [
+   {
+    "who": "إيميلات الحملات",
+    "stage": "بيراقب الإيميل على أي جديد من الحملات",
+    "when": "30 دقايق",
+    "at": "2027-01-01T11:56:47Z"
+   },
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "37 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T11:18:28Z"
    },
    {
     "who": "تذكير الصلاة",
     "stage": "بيتابع تذكير الصلاة",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T09:58:08Z"
    },
    {
     "who": "التعليقات",
     "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "ساعتين",
+    "when": "3 ساعات",
     "at": "2027-01-01T09:06:36Z"
    },
    {
@@ -2633,12 +2639,6 @@
     "stage": "بيراقب درافت YOOBOX وبيجهّز مقاطعه",
     "when": "3 ساعات",
     "at": "2027-01-01T08:52:26Z"
-   },
-   {
-    "who": "خط تيك توك",
-    "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
-    "when": "4 ساعات",
-    "at": "2027-01-01T07:41:36Z"
    }
   ],
   "blocked": []

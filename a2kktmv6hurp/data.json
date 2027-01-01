@@ -1,6 +1,6 @@
 {
- "refreshed_at": "2027-01-01T11:56:03+02:00",
- "refreshed_at_cairo": "1 يناير 2027، 11:56 ص",
+ "refreshed_at": "2027-01-01T12:25:03+02:00",
+ "refreshed_at_cairo": "1 يناير 2027، 12:25 م",
  "source": "contentrewards.com — ahmedh-5ich",
  "currency": "USD",
  "totals": {
@@ -8,7 +8,7 @@
   "pending": 140,
   "approved": 13,
   "rejected": 36,
-  "views": 3794,
+  "views": 3796,
   "earnings": 7.09
  },
  "campaigns": [
@@ -663,7 +663,7 @@
     "approved": 13,
     "rejected": 36
    },
-   "views": 832,
+   "views": 834,
    "rate_label": "$1.00/1K",
    "top_rate": 1.0,
    "rate_groups": [
@@ -812,6 +812,16 @@
      "at": "2026-12-30T19:59:19.000Z"
     },
     {
+     "p": "تيك توك",
+     "a": "@ahmedhamza3123",
+     "t": "he said he'd be friendly #ad #MISFITZ @antihero_studios follow @CinderRaider",
+     "s": "approved",
+     "v": 3,
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037",
+     "dur": 21,
+     "at": "2026-12-31T22:05:04.000Z"
+    },
+    {
      "p": "يوتيوب",
      "a": "9889not sure",
      "t": "MISFITZ is out now on iOS and Android",
@@ -834,12 +844,12 @@
     {
      "p": "تيك توك",
      "a": "@ahmedhamza3123",
-     "t": "he said he'd be friendly #ad #MISFITZ @antihero_studios follow @CinderRaider",
+     "t": "glitch storm, a convoy and the circle closing all at once #ad #MISFITZ @antihero_studios follow @CinderRaider",
      "s": "approved",
      "v": 2,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725585908983926037",
-     "dur": 21,
-     "at": "2026-12-31T22:05:04.000Z"
+     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725586191503920390",
+     "dur": 23,
+     "at": "2026-12-31T22:03:44.000Z"
     },
     {
      "p": "يوتيوب",
@@ -880,16 +890,6 @@
      "u": "https://www.youtube.com/watch?v=As5UFcJXpMY",
      "dur": 24,
      "at": "2027-01-01T01:40:47.000Z"
-    },
-    {
-     "p": "تيك توك",
-     "a": "@ahmedhamza3123",
-     "t": "glitch storm, a convoy and the circle closing all at once #ad #MISFITZ @antihero_studios follow @CinderRaider",
-     "s": "approved",
-     "v": 1,
-     "u": "https://www.tiktok.com/@ahmedhamza3123/video/7725586191503920390",
-     "dur": 23,
-     "at": "2026-12-31T22:03:44.000Z"
     },
     {
      "p": "يوتيوب",
@@ -2608,12 +2608,18 @@
   }
  ],
  "now": {
-  "stamp": "1 يناير 2027، 11:56 ص",
+  "stamp": "1 يناير 2027، 12:25 م",
   "items": [
+   {
+    "who": "تذكير الصلاة",
+    "stage": "بيتابع تذكير الصلاة",
+    "when": "26 دقايق",
+    "at": "2027-01-01T09:58:08Z"
+   },
    {
     "who": "التعليقات",
     "stage": "بيكتب تعليقات على فيديوهات في نفس المجال",
-    "when": "49 دقايق",
+    "when": "ساعة",
     "at": "2027-01-01T09:06:36Z"
    },
    {
@@ -2625,7 +2631,7 @@
    {
     "who": "كل الحملات",
     "stage": "بيفتح الحملات اللي لسه مبدوءة ويجهّز أول مقاطع",
-    "when": "ساعة",
+    "when": "ساعتين",
     "at": "2027-01-01T08:17:35Z"
    },
    {
@@ -2633,12 +2639,6 @@
     "stage": "بيرفع المقاطع على تيك توك ويقدّمها على الحملة",
     "when": "ساعتين",
     "at": "2027-01-01T07:41:36Z"
-   },
-   {
-    "who": "إيميلات الحملات",
-    "stage": "بيراقب الإيميل على أي جديد من الحملات",
-    "when": "ساعتين",
-    "at": "2027-01-01T07:21:14Z"
    }
   ],
   "blocked": []
